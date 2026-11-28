@@ -33,3 +33,16 @@ console.log(`marks : ${marks}`);
 
 // Block Scope
 
+{
+    let height = 23;
+    const width = 79;
+    console.log(height);
+    console.log(width);
+}
+
+// console.log(height); // undefined
+// console.log(width);  // undefined
+
+
+// Teen valid variable names aur teen invalid variable names ke examples comments mein likho.
+
