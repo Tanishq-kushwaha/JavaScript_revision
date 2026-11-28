@@ -11,6 +11,25 @@ let futureGoal = undefined;
 
 
 // Har variable ka value aur typeof print karo.
+console.log(name);
+console.log(typeof name);
+console.log(age);
+console.log(typeof age);
+console.log(course);
+console.log(typeof course);
+console.log(isLearningJS);
+console.log(typeof isLearningJS);
+console.log(percentage);
+console.log(typeof percentage);
+console.log(address);
+console.log(typeof address);
+console.log(futureGoal);
+console.log(typeof futureGoal);
+
 // Ek variable let se banao aur uski value change karke print karo.
-// Ek variable const se banao aur uski value change karne ki koshish mat karna.
+let marks = 55;
+marks = 76;
+console.log(`marks : ${marks}`);
+
+// Block Scope
 
