@@ -56,3 +56,22 @@ let yourName = "Tanishq";
 //let 32 = 65;
 // let Mo-han = "mohan";
 // let 1he = "raghav";
+
+
+
+
+const profile = {
+    name: "Tanishq",
+    age: 18,
+    course: "information technology",
+    isLearningJS: true,
+    percentage: 88
+};
+
+console.log("------ MY PROFILE ------");
+console.log(`Name : ${profile.name}`);
+console.log(`Age : ${profile.age}`);
+console.log(`Course : ${profile.course}`);
+console.log(`Learning JavaScript: ${profile.isLearningJS}`);
+console.log(`Percentage : ${profile.percentage}`);
+console.log("------------------------");
