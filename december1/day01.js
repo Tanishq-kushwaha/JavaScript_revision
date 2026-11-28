@@ -46,3 +46,13 @@ console.log(`marks : ${marks}`);
 
 // Teen valid variable names aur teen invalid variable names ke examples comments mein likho.
 
+// valid variables
+let maxHight = 25;
+let $score = 2;
+let yourName = "Tanishq";
+
+// invalid variable name
+
+//let 32 = 65;
+// let Mo-han = "mohan";
+// let 1he = "raghav";
