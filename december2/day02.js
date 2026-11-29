@@ -44,17 +44,35 @@ attendance = Number(attendance);
 
 
 
-let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
-console.log(result);
+// let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
+// console.log(result);
 
-function grade(marks) {
-    if (marks >= 80) return"A"; 
-    if (marks >= 60) return "B";
-    if (marks >= 33) return"C";
-    if (marks < 33) return "F";
+// function grade(marks) {
+//     if (marks >= 80) return "A";
+//     if (marks >= 60) return "B";
+//     if (marks >= 33) return "C";
+//     if (marks < 33) return "F";
+// }
+
+// console.log(grade(marks));
+
+
+
+function data(marks, attendance) {
+    let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
+    function grade(marks) {
+        if (marks >= 80) return "A";
+        if (marks >= 60) return "B";
+        if (marks >= 33) return "C";
+        return "F";
+    }
+    return { status: result, grade: grade(marks) };
 }
 
-console.log(grade(marks));
+console.log(data(85, 90));
+console.log(data(65, 80));
+console.log(data(30, 90));
+console.log(data(90, 60)); //because there marks are 80+ that was the reason return "A", but attendance are short there was he fall.
 
 
 console.log(Boolean([])); // true
