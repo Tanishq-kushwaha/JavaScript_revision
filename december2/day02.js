@@ -34,3 +34,13 @@
 // - [ ] All 3 truthiness results are correct
 // - [ ] All 4 test cases pass successfully
 // - [ ] You are able to explain your logic
+
+
+let marks = "85";
+let attendance = "90";
+
+marks = Number(marks);
+attendance = Number(attendance);
+
+let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail" ;
+console.log(result);
