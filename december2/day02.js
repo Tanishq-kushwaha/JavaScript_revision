@@ -62,6 +62,10 @@ function data(marks, attendance) {
     if (Number.isNaN(marks) || Number.isNaN(attendance)) {
         return "invalid input";
     }
+    
+    console.log(typeof marks === "number");
+    console.log(typeof attendance === "number");
+
     let result = marks >= 33 && attendance >= 75 ? "PASS" : "FAIL";
     function grade(marks) {
         if (marks >= 80) return "A";
@@ -84,5 +88,5 @@ console.log(Boolean({})); // true
 console.log(Boolean("")); // false
 
 
-console.log(typeof marks === "number"); //true
+
 
