@@ -36,11 +36,8 @@
 // - [ ] You are able to explain your logic
 
 
-let marks = "85";
-let attendance = "90";
 
-marks = Number(marks);
-attendance = Number(attendance);
+
 
 
 
@@ -59,7 +56,13 @@ attendance = Number(attendance);
 
 
 function data(marks, attendance) {
-    let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
+
+    marks = Number(marks);
+    attendance = Number(attendance);
+    if (Number.isNaN(marks) || Number.isNaN(attendance)) {
+        return "invalid input";
+    }
+    let result = marks >= 33 && attendance >= 75 ? "PASS" : "FAIL";
     function grade(marks) {
         if (marks >= 80) return "A";
         if (marks >= 60) return "B";
@@ -69,16 +72,17 @@ function data(marks, attendance) {
     return { status: result, grade: grade(marks) };
 }
 
-console.log(data(85, 90));
-console.log(data(65, 80));
-console.log(data(30, 90));
-console.log(data(90, 60)); //because there marks are 80+ that was the reason return "A", but attendance are short there was he fall.
+console.log(data("85", "90"));
+console.log(data("65", "80"));
+console.log(data("30", "90"));
+console.log(data("90", "60")); //because there marks are 80+ that was the reason return "A", but attendance are short there was he fall.
 
+console.log(data("hello", "90"));
 
 console.log(Boolean([])); // true
 console.log(Boolean({})); // true
 console.log(Boolean("")); // false
 
 
-console.log(typeof mark); // false
+console.log(typeof marks === "number"); //true
 
