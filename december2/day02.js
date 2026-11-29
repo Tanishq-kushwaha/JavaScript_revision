@@ -42,14 +42,17 @@ let attendance = "90";
 marks = Number(marks);
 attendance = Number(attendance);
 
+
+
 let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
 console.log(result);
 
 function grade(marks) {
-    if (marks >= 80) console.log("A");
-    if (marks >= 60) console.log("B");
-    if (marks >= 33) console.log("C");
-    if (marks < 33) console.log("F");
+    if (marks >= 80) return console.log("A"); 
+    if (marks >= 60) return console.log("B");
+    if (marks >= 33) return console.log("C");
+    if (marks < 33) return console.log("F");
 }
 
+grade(67);
 
