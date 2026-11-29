@@ -1,24 +1,36 @@
-// 4 questions
-// Outputs aur har question ka short reason batao.
+// Project: Student Result Analyzer
+// Difficulty: Beginner · Estimated time: 25–35 minutes
 
-// // Q1
-// let x = 10;
-// x += 5;
-// x *= 2;
-// console.log(x);
+// You need to create a small program that analyzes a student's marks and attendance.
 
-// // Q2
-// let y = 20;
-// y -= 5;
-// y /= 3;
-// console.log(y);
+// Requirements:
+// 1. Initially, store the marks and attendance as strings.
+// 2. Convert them into numbers using `Number()`.
+// 3. Determine whether the student has passed or failed:
+// - Marks must be at least 33.
+// - Attendance must be at least 75%.
+// - Both conditions must be true.
+// 4. Use a ternary operator to decide between "PASS" or "FAIL".
+// 5. Assign a grade based on the marks:
+// - 80 or above → A
+// - 60–79 → B
+// - 33–59 → C
+// - Below 33 → F
+// 6. Use `Boolean()` to print the truthiness of an empty array, an empty object, and an empty string.
+// 7. Use `===` to verify that the converted marks are of the type 'number' (and not a string).
+// Test cases
+// Test your program using the following values:
 
-// // Q3
-// let age = 16;
-// let status = age >= 18 ? "Adult" : "Minor";
-// console.log(status);
+// Test	Marks	Attendance
+// 1	"85"	"90"
+// 2	"65"	"80"
+// 3	"30"	"90"
+// 4	"90"	"60"
 
-// // Q4
-// let marks = 75;
-// let grade = marks >= 80 ? "A" : marks >= 60 ? "B" : "C";
-// console.log(grade);
+// Acceptance criteria
+// - [ ] Correct PASS/FAIL result
+// - [ ] Correct grade
+// - [ ] Correct type conversion
+// - [ ] All 3 truthiness results are correct
+// - [ ] All 4 test cases pass successfully
+// - [ ] You are able to explain your logic
