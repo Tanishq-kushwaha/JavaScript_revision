@@ -48,11 +48,19 @@ let result = marks >= 33 && attendance >= 75 ? "PASS" : "Fail";
 console.log(result);
 
 function grade(marks) {
-    if (marks >= 80) return console.log("A"); 
-    if (marks >= 60) return console.log("B");
-    if (marks >= 33) return console.log("C");
-    if (marks < 33) return console.log("F");
+    if (marks >= 80) return"A"; 
+    if (marks >= 60) return "B";
+    if (marks >= 33) return"C";
+    if (marks < 33) return "F";
 }
 
-grade(67);
+console.log(grade(marks));
+
+
+console.log(Boolean([])); // true
+console.log(Boolean({})); // true
+console.log(Boolean("")); // false
+
+
+console.log(typeof mark); // false
 
