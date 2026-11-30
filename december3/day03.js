@@ -56,3 +56,17 @@ function login(isRegistered, passwordCorrect) {
 
 
 
+// Day 03 — Ab final project
+// Ab tumhe ek Marks-to-Grade Program banana hai.
+
+// Requirements:
+// 1. Function getGrade(marks) banao.
+// 2. Empty input aur non-numeric input reject karo.
+// 3. Marks sirf 0–100 ke beech valid hon.
+// 4. Grading rules:
+//    - 80–100 → A
+//    - 60–79 → B
+//    - 33–59 → C
+//    - 0–32 → F
+// 5. Invalid input par "Invalid Marks" return karo.
+// Boundary tests: -1, 0, 32, 33, 59, 60, 79, 80, 100, 101, "", "hello".
