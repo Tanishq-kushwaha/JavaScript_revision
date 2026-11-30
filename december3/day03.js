@@ -6,43 +6,43 @@
 // - Otherwise → No discount.
 
 
-// let amount = 4000;
+let amount = 4000;
 
-// if (amount >= 5000) {
-//     console.log("20% discount");
-// } else if (amount >= 3000) {
-//     console.log("10% discount");
-// } else if (amount >= 1000) {
-//     console.log("5% discount");
-// } else {
-//     console.log("No discount");
-// }
+if (amount >= 5000) {
+    console.log("20% discount");
+} else if (amount >= 3000) {
+    console.log("10% discount");
+} else if (amount >= 1000) {
+    console.log("5% discount");
+} else {
+    console.log("No discount");
+}
 
 // Tumhara challenge
 // Ek website login system imagine karo.
 
-// // Rules:
-// // 1. Agar isRegistered false hai → "Please register".
-// // 2. Agar registered hai, tab password check karo.
-// // 3. Password correct hai → "Login successful".
-// // 4. Password incorrect hai → "Wrong password".
+// Rules:
+// 1. Agar isRegistered false hai → "Please register".
+// 2. Agar registered hai, tab password check karo.
+// 3. Password correct hai → "Login successful".
+// 4. Password incorrect hai → "Wrong password".
 
 
 
 
-// function userLogin(isRegistered, passwordCorrect) {
-//     if (isRegistered) {
-//         if (passwordCorrect) {
-//             return "Login successful";
-//         } else {
-//             return "Wrong password";
-//         }
-//     } else {
-//         return "Please register";
-//     }
-// }
+function userLogin(isRegistered, passwordCorrect) {
+    if (isRegistered) {
+        if (passwordCorrect) {
+            return "Login successful";
+        } else {
+            return "Wrong password";
+        }
+    } else {
+        return "Please register";
+    }
+}
 
-// userLogin(true, false);
+userLogin(true, false);
 
 
 
