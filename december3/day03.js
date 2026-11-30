@@ -17,3 +17,4 @@ if (amount >= 5000) {
 } else {
     console.log("No discount");
 }
+
