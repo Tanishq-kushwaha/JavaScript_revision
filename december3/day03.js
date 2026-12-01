@@ -72,7 +72,7 @@ function login(isRegistered, passwordCorrect) {
 // Boundary tests: -1, 0, 32, 33, 59, 60, 79, 80, 100, 101, "", "hello".
 
 function getGrade(marks) {
-    if (marks === null || marks === undefined || String(marks).trim() === "") return "Rejected";
+    if (marks === null || marks === undefined || String(marks).trim() === "" || typeof marks === "boolean") return "Rejected";
     marks = Number(marks);
     if (Number.isNaN(marks)) return "only Numeric values are allow";
     if (marks < 0 || marks > 100) return "Invalid Marks";
@@ -87,4 +87,4 @@ function getGrade(marks) {
 console.log(getGrade(85));
 console.log(getGrade("hello"));
 console.log(getGrade("   "));
-console.log(getGrade(true));
+console.log(getGrade(false));
