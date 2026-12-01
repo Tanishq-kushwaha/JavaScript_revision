@@ -43,4 +43,4 @@ function multiplicationTable(n) {
         init1++;
     }
 }
-console.log(multiplicationTable(7));
+multiplicationTable(7);
