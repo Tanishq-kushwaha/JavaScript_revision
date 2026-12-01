@@ -37,6 +37,7 @@ function factorial(n) {
 
 
 function multiplicationTable(n) {
+    if(n < 1 || Number.isNaN(n) || !Number.isInteger(n) ) return "invalid input";
     let result = [];
     let init1 = 1;
     while (init1 <= 10) {
@@ -45,4 +46,5 @@ function multiplicationTable(n) {
     }
     return result;
 }
+
 console.log(multiplicationTable(7));
