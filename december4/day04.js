@@ -47,4 +47,24 @@ function multiplicationTable(n) {
     return result;
 }
 
-console.log(multiplicationTable(7));
+// console.log(multiplicationTable(7));
+
+
+// Next: Problem 4/8 — Count Digits
+// Examples:
+// - 12345 → 5
+// - 908 → 3
+// - 7 → 1
+
+function digitCount(n){
+   if(n === 0) return 1;
+    let digit = 0;
+    while(n > 0){
+     n = n / 10;
+     n = Math.floor(n);
+     digit++;
+    }
+    return digit;
+}
+
+console.log(digitCount(0));
