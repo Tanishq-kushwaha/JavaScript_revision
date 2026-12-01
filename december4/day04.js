@@ -20,15 +20,27 @@ function sumNumbers(n) {
 // Problem 2/8 — Factorial
 
 function factorial(n) {
-    if (n < 0 || !Number.isInteger(n) ) return "Enter valid number";
-    let i = 1;
+    if (n < 0 || !Number.isInteger(n)) return "Enter valid number";
+    let init = 1;
     let fact = 1;
-    while (i <= n) {
-     fact = fact * i;
-    i++;
+    while (init <= n) {
+        fact = fact * init;
+        init++;
     }
     return fact;
 }
 
-console.log(factorial(7.8));
+// console.log(factorial(6));
 
+
+// Problem 3/8 — Multiplication Table
+
+
+function multiplicationTable(n) {
+    let init1 = 1;
+    while (init1 <= 10) {
+        console.log(`${n} x ${init1} : ${n * init1}`);
+        init1++;
+    }
+}
+console.log(multiplicationTable(7));
