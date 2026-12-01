@@ -37,10 +37,12 @@ function factorial(n) {
 
 
 function multiplicationTable(n) {
+    let result = [];
     let init1 = 1;
     while (init1 <= 10) {
-        console.log(`${n} x ${init1} : ${n * init1}`);
+        result.push(n * init1);
         init1++;
     }
+    return result;
 }
-multiplicationTable(7);
+console.log(multiplicationTable(7));
