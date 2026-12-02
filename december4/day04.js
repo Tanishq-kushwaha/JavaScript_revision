@@ -88,3 +88,7 @@ function reverseNumber(n){
 
 
 // Problem 6/8 — Prime Number Check
+
+function isPrime(n){
+    
+}
