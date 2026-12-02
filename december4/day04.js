@@ -117,7 +117,7 @@ function isPrime(n) {
 
 function pattern(n) {
     for (let i = 0; i < n; i++) {
-         let row = "";
+        let row = "";
         for (let j = 0; j <= i; j++) {
             row += "*";
         }
@@ -125,7 +125,22 @@ function pattern(n) {
     }
 }
 
-pattern(5);
+// pattern(9);
 
 
+// Problem 8/8 — Find Maximum
 
+let numbers = [12, 45, 7, 89, 23, 56];
+
+function findMax(arr) {
+    let max = arr[0];
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+    return max;
+}
+
+console.log(findMax(numbers));
+console.log(findMax([5]));
