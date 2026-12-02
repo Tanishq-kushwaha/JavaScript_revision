@@ -142,5 +142,7 @@ function findMax(arr) {
     return max;
 }
 
-console.log(findMax(numbers));
-console.log(findMax([5]));
+// console.log(findMax(numbers));
+// console.log(findMax([5]));
+
+// completed
