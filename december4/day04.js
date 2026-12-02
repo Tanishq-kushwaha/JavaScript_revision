@@ -37,7 +37,7 @@ function factorial(n) {
 
 
 function multiplicationTable(n) {
-    if(n < 1 || Number.isNaN(n) || !Number.isInteger(n) ) return "invalid input";
+    if (n < 1 || Number.isNaN(n) || !Number.isInteger(n)) return "invalid input";
     let result = [];
     let init1 = 1;
     while (init1 <= 10) {
@@ -56,13 +56,13 @@ function multiplicationTable(n) {
 // - 908 → 3
 // - 7 → 1
 
-function digitCount(n){
-   if(n === 0) return 1;
+function digitCount(n) {
+    if (n === 0) return 1;
     let digit = 0;
-    while(n > 0){
-     n = n / 10;
-     n = Math.floor(n);
-     digit++;
+    while (n > 0) {
+        n = n / 10;
+        n = Math.floor(n);
+        digit++;
     }
     return digit;
 }
@@ -71,15 +71,15 @@ function digitCount(n){
 
 // Problem 5/8 Reverce the Number
 
-function reverseNumber(n){
-   let reverse = 0;
-    
-   while(n > 0){
-     let digit = n % 10;
-     reverse = reverse * 10 + digit;
-     n =  Math.floor(n/10);
-   }
-   return reverse;
+function reverseNumber(n) {
+    let reverse = 0;
+
+    while (n > 0) {
+        let digit = n % 10;
+        reverse = reverse * 10 + digit;
+        n = Math.floor(n / 10);
+    }
+    return reverse;
 }
 
 // console.log(reverseNumber(1234));
@@ -89,6 +89,19 @@ function reverseNumber(n){
 
 // Problem 6/8 — Prime Number Check
 
-function isPrime(n){
-    
+function isPrime(n) {
+    if(n < 2) return "Non Prime";
+    let times = Math.floor(n / 2);
+    for (let i = 2; i <= times; i++) {
+        if (n % i === 0){
+            return "Non Prime";
+        }
+   }
+   return "Prime";
 }
+
+// console.log(isPrime(1));  // Non Prime
+// console.log(isPrime(2));  // Prime
+// console.log(isPrime(9));  // Non Prime
+// console.log(isPrime(11)); // Prime
+// console.log(isPrime(37)); // Prime
