@@ -82,5 +82,9 @@ function reverseNumber(n){
    return reverse;
 }
 
-console.log(reverseNumber(1234));
-console.log(reverseNumber(507));
+// console.log(reverseNumber(1234));
+// console.log(reverseNumber(507));
+
+
+
+// Problem 6/8 — Prime Number Check
