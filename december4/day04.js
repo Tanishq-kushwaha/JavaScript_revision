@@ -115,15 +115,17 @@ function isPrime(n) {
 // ****
 // *****
 
-
 function pattern(n) {
-
-    for (let i = 1; i <= n; i++) {
-        console.log("");
+    for (let i = 0; i < n; i++) {
+         let row = "";
         for (let j = 0; j <= i; j++) {
-            console.log("*")
+            row += "*";
         }
+        console.log(row);
     }
 }
 
-pattern(5);//
+pattern(5);
+
+
+
