@@ -90,14 +90,14 @@ function reverseNumber(n) {
 // Problem 6/8 — Prime Number Check
 
 function isPrime(n) {
-    if(n < 2) return "Non Prime";
+    if (n < 2) return "Non Prime";
     let times = Math.floor(n / 2);
     for (let i = 2; i <= times; i++) {
-        if (n % i === 0){
+        if (n % i === 0) {
             return "Non Prime";
         }
-   }
-   return "Prime";
+    }
+    return "Prime";
 }
 
 // console.log(isPrime(1));  // Non Prime
@@ -105,3 +105,25 @@ function isPrime(n) {
 // console.log(isPrime(9));  // Non Prime
 // console.log(isPrime(11)); // Prime
 // console.log(isPrime(37)); // Prime
+
+
+// Problem 7/8 — Pattern Printing
+
+// *
+// **
+// ***
+// ****
+// *****
+
+
+function pattern(n) {
+
+    for (let i = 1; i <= n; i++) {
+        console.log("");
+        for (let j = 0; j <= i; j++) {
+            console.log("*")
+        }
+    }
+}
+
+pattern(5);//
