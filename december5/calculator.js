@@ -11,6 +11,7 @@ const multiply = function (a, b) {
 }
 
 const divide = function (a, b) {
+    if(b === 0) return "Cannot divide by zero";
     return a / b;
 }
 
@@ -20,15 +21,20 @@ const divide = function (a, b) {
 
 function calculate(a, b, operator){
     if(operator === "+"){
-        add();
+       return add(a, b);
     }
-    if(operator === "-"){
-        subtract();
+     else if(operator === "-"){
+       return subtract(a, b);
     }
-    if(operator === "*"){
-        multiply();
+     else if(operator === "*"){
+       return multiply(a, b);
     }
-    if(operator === "/"){
-        divide();
+     else if(operator === "/"){
+       return divide(a, b);
+    }
+    else{
+        return "Invalid operator";
     }
 }
+
+
