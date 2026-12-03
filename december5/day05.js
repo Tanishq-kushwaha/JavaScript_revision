@@ -111,4 +111,8 @@ function reverseString(str){
     return reverce;
 }
 
-console.log(reverseString("hwll"));
+// console.log(reverseString("hwll"));
+// console.log(reverseString("hello"));
+// console.log(reverseString("a"));
+// console.log(reverseString(""));
+// console.log(reverseString("12345"));
