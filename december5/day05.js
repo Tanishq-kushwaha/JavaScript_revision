@@ -37,9 +37,9 @@ function isEven(n) {
 
 // Utility 4/8 — getMax(a, b)
 
-function getMax(a, b){
-    if(a>b) return a;
-    return b;  
+function getMax(a, b) {
+    if (a > b) return a;
+    return b;
 }
 
 // console.log(getMax(10, 20)); // 20
@@ -50,8 +50,8 @@ function getMax(a, b){
 
 // Utility 5/8 — isPositive(n)
 
-function isPositive(n){
-    return n > 0 ;
+function isPositive(n) {
+    return n > 0;
 }
 
 // console.log(isPositive(5));
@@ -63,19 +63,37 @@ function isPositive(n){
 // Utility 6/8 — calculateDiscount(price, percentage)
 
 
-function calculateDiscount(price, percentage){
-    if(price >= 0 && (percentage >= 0 && percentage <= 100) ){
-    let discount = price*percentage / 100;
-      discount = price - discount;
-      return discount;
-    }else {
+function calculateDiscount(price, percentage) {
+    if (price >= 0 && (percentage >= 0 && percentage <= 100)) {
+        let discount = price * percentage / 100;
+        discount = price - discount;
+        return discount;
+    } else {
         return "invalid input"
     }
 
 }
 
-console.log(calculateDiscount(0, 10));
-console.log(calculateDiscount(1000, 100));
-console.log(calculateDiscount(1000, -5));
-console.log(calculateDiscount(1000, 101));
+// console.log(calculateDiscount(0, 10));
+// console.log(calculateDiscount(1000, 100));
+// console.log(calculateDiscount(1000, -5));
+// console.log(calculateDiscount(1000, 101));
 
+
+// Utility 7/8 — countVowels(str)
+// String mein total vowels count karke return karo.
+
+function countVowels(str) {
+    let count = 0;
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] === "a" || str[i] === "A" || str[i] === "e" || str[i] === "E" || str[i] === "i" || str[i] === "I" || str[i] === "o" || str[i] === "O" || str[i] === "u" || str[i] === "U") {
+            count++;
+        }
+    }
+    return count;
+}
+console.log(countVowels("hello"));      // 2
+console.log(countVowels("javascript")); // 3
+console.log(countVowels("AEIOU"));      // 5
+console.log(countVowels("xyz"));        // 0
+console.log(countVowels(""));           // ?
