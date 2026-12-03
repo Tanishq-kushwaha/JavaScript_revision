@@ -23,8 +23,7 @@ function celsiusToFahrenheit(celsius) {
 // Utility Function 3/8 — Even or Odd
 
 function isEven(n) {
-    if (n % 2 === 0) return true;
-    return false;
+    return n % 2 === 0;
 }
 
-// console.log(isEven(7))
+// console.log(isEven(6))
