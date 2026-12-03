@@ -37,4 +37,9 @@ function calculate(a, b, operator){
     }
 }
 
-
+console.log(calculate(10, 5, "+"));
+console.log(calculate(10, 5, "-"));
+console.log(calculate(10, 5, "*"));
+console.log(calculate(10, 5, "/"));
+console.log(calculate(10, 0, "/"));
+console.log(calculate(10, 5, "%"));
