@@ -92,8 +92,13 @@ function countVowels(str) {
     }
     return count;
 }
-console.log(countVowels("hello"));      // 2
-console.log(countVowels("javascript")); // 3
-console.log(countVowels("AEIOU"));      // 5
-console.log(countVowels("xyz"));        // 0
-console.log(countVowels(""));           // ?
+
+// console.log(countVowels("hello"));      // 2
+// console.log(countVowels("javascript")); // 3
+// console.log(countVowels("AEIOU"));      // 5
+// console.log(countVowels("xyz"));        // 0
+// console.log(countVowels(""));           // 0
+
+
+
+// Utility 8/8 — reverseString(str)
