@@ -32,3 +32,17 @@ function isEven(n) {
 // console.log(isEven(0));
 // console.log(isEven(2.5));
 // console.log(isEven("4"));   % operator string ko number mein convert kar deta hai
+
+
+
+// Utility 4/8 — getMax(a, b)
+
+function getMax(a, b){
+    if(a>b) return a;
+    return b;  
+}
+
+// console.log(getMax(10, 20)); // 20
+// console.log(getMax(7, 3)); // 7
+// console.log(getMax(-5, -2)); // -2
+// console.log(getMax(5, 5)); // 5
