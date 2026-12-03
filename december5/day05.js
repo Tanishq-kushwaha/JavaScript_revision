@@ -102,3 +102,9 @@ function countVowels(str) {
 
 
 // Utility 8/8 — reverseString(str)
+
+function reverseString(str){
+    for(let i = 0; i < str.length; i++){
+        
+    }
+}
