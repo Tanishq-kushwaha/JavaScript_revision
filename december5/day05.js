@@ -104,7 +104,11 @@ function countVowels(str) {
 // Utility 8/8 — reverseString(str)
 
 function reverseString(str){
-    for(let i = 0; i < str.length; i++){
-        
+    let reverce = "";
+    for(let i = str.length - 1; i >= 0; i--){
+      reverce += str[i];
     }
+    return reverce;
 }
+
+console.log(reverseString("hwll"));
