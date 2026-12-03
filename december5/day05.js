@@ -46,3 +46,15 @@ function getMax(a, b){
 // console.log(getMax(7, 3)); // 7
 // console.log(getMax(-5, -2)); // -2
 // console.log(getMax(5, 5)); // 5
+
+
+// Utility 5/8 — isPositive(n)
+
+function isPositive(n){
+    return n > 0 ;
+}
+
+// console.log(isPositive(5));
+// console.log(isPositive(0));
+// console.log(isPositive(-3));
+// console.log(isPositive(0.5));
