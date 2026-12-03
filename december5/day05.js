@@ -27,3 +27,8 @@ function isEven(n) {
 }
 
 // console.log(isEven(6))
+
+// console.log(isEven(-4));
+// console.log(isEven(0));
+// console.log(isEven(2.5));
+// console.log(isEven("4"));   % operator string ko number mein convert kar deta hai
