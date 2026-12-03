@@ -58,3 +58,22 @@ function isPositive(n){
 // console.log(isPositive(0));
 // console.log(isPositive(-3));
 // console.log(isPositive(0.5));
+
+
+// Utility 6/8 — calculateDiscount(price, percentage)
+
+
+function calculateDiscount(price, percentage){
+    if(price > 0 && (percentage >= 0 && percentage <= 100) ){
+    let discount = price*percentage / 100;
+      discount = price - discount;
+      return discount;
+    }else {
+        return "invalid input"
+    }
+
+}
+
+console.log(calculateDiscount(1000, 100));
+console.log(calculateDiscount(500, 20));
+console.log(calculateDiscount(200, 0));
