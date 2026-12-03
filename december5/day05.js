@@ -64,7 +64,7 @@ function isPositive(n){
 
 
 function calculateDiscount(price, percentage){
-    if(price > 0 && (percentage >= 0 && percentage <= 100) ){
+    if(price >= 0 && (percentage >= 0 && percentage <= 100) ){
     let discount = price*percentage / 100;
       discount = price - discount;
       return discount;
@@ -74,6 +74,8 @@ function calculateDiscount(price, percentage){
 
 }
 
+console.log(calculateDiscount(0, 10));
 console.log(calculateDiscount(1000, 100));
-console.log(calculateDiscount(500, 20));
-console.log(calculateDiscount(200, 0));
+console.log(calculateDiscount(1000, -5));
+console.log(calculateDiscount(1000, 101));
+
