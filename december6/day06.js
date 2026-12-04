@@ -95,5 +95,18 @@ function findApplicant(applications, id){
     return applications.find((e) => e.id === id);
 }
 
-console.log(findApplicant(applications, 103))
+// console.log(findApplicant(applications, 103));
 
+
+
+// Problem 5/10 — Check Pending Applications
+// create hasPendingApplication(applications) function.
+// Requirement: If at least one applicant's status is "Pending", then return true. Otherwise false.
+// Constraint: some() must be used.
+
+
+function hasPendingApplication(applications){
+    return applications.some((e)=> e.status === "Pending");
+}
+
+// console.log(hasPendingApplication(applications));
