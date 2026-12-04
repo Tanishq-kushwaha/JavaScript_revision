@@ -12,6 +12,13 @@ const applications = [
 
 // Task: Create a function `getSelectedApplications(applications)` that returns a new array containing only the selected applicants.
 
-function getSelectedApplications(applications){
+// Constraints:
+// - Do not use loops manually.
+// - Use `filter()`.
+// - The original array must remain unchanged.
 
+function getSelectedApplications(applications) {
+    return applications.filter((application) => application.status === "Selected");
 }
+
+console.log(getSelectedApplications(applications));
