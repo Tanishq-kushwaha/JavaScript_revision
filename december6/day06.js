@@ -134,8 +134,9 @@ function areAllSelected(applications) {
 // 140000
 
 function getTotalSalary(applications) {
-    return applications.reduce((acc, applicant) => acc + applicant.salary,  
-     acc = 0); 
+    return applications.reduce((acc, applicant) => acc + applicant.salary,
+        0
+    );
 }
 
 console.log(getTotalSalary(applications));
