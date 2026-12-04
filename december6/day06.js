@@ -50,6 +50,6 @@ function incSalary(arr) {
     return updated;
 }
 
-console.log(incSalary(applications));
-console.log(applications[0].salary);
-console.log(applications[1].salary);
+// console.log(incSalary(applications));
+// console.log(applications[0].salary);
+// console.log(applications[1].salary);
