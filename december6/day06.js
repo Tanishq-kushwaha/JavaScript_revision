@@ -150,10 +150,28 @@ function getTotalSalary(applications) {
 // - Expected output: 35000
 // You must use only one `reduce()` call this time.
 
-function getHighestSalary(applications){
-     return applications.reduce((acc, applicant) => acc < applicant.salary ? applicant.salary : acc , 0 
+function getHighestSalary(applications) {
+    return applications.reduce((acc, applicant) => acc < applicant.salary ? applicant.salary : acc, 0
     );
 }
 
 
-console.log(getHighestSalary(applications));
+// console.log(getHighestSalary(applications));
+
+
+// Problem 9/10 — Rejected Applications
+// create getRejectedNames(applications) function.
+
+// Requirements:
+// - Return the names of only those applicants with “Rejected” status.
+// - Use filter() and map().
+// - Expected output: ["Neha"]
+
+
+function getRejectedNames(applications) {
+    let rejected = applications.filter((e) => e.status === "Rejected");
+    return rejected.map((rejected) => rejected.name);
+}
+
+
+console.log(getRejectedNames(applications));
