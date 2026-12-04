@@ -43,7 +43,7 @@ function incSalary(arr) {
     const updated = applicants.map(applicant => {
         return {
             ...applicant,
-            salary: applicant.salary * 1.1
+            salary: Math.round(applicant.salary * 1.1)
         };
     });
 
@@ -53,3 +53,13 @@ function incSalary(arr) {
 // console.log(incSalary(applications));
 // console.log(applications[0].salary);
 // console.log(applications[1].salary);
+
+
+
+
+// Problem 3/10 — Frontend Applicants
+
+// Create a function `getFrontendApplicants(applications)` that returns an array of names of applicants who applied for the 'Frontend' role.
+// Expected output:
+// ["Rahul", "Priya"]
+// Constraint: You must use both `filter()` and `map()`.
