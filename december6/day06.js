@@ -38,16 +38,18 @@ function getSelectedApplications(applications) {
 // 3. All other properties of each applicant (id, name, role, status) must be preserved.
 
 
-function incSalary(arr){
-   let applicants = getSelectedApplications(arr);
- const updated = applicants.map(applicant => {
-    return updatedApplicant = {
-    ...applicant,
-    salary: applicant.salary * 1.1
-};
-});
-   
+function incSalary(arr) {
+    let applicants = getSelectedApplications(arr);
+    const updated = applicants.map(applicant => {
+        return {
+            ...applicant,
+            salary: applicant.salary * 1.1
+        };
+    });
+
     return updated;
 }
 
 console.log(incSalary(applications));
+console.log(applications[0].salary);
+console.log(applications[1].salary);
