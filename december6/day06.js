@@ -91,7 +91,7 @@ function getFrontendApplicants(applications) {
 // Constraint: find() must be used.
 // First try yourself.
 
-function findApplicant(applications, id){
+function findApplicant(applications, id) {
     return applications.find((e) => e.id === id);
 }
 
@@ -105,8 +105,8 @@ function findApplicant(applications, id){
 // Constraint: some() must be used.
 
 
-function hasPendingApplication(applications){
-    return applications.some((e)=> e.status === "Pending");
+function hasPendingApplication(applications) {
+    return applications.some((e) => e.status === "Pending");
 }
 
 // console.log(hasPendingApplication(applications));
@@ -118,7 +118,7 @@ function hasPendingApplication(applications){
 // Requirement: If the status of all applicants is "Selected", then true should be returned.
 // Constraint: Every() must be used.
 
-function areAllSelected(applications){
+function areAllSelected(applications) {
     return applications.every((e) => e.status === "Selected");
 }
 
@@ -133,9 +133,8 @@ function areAllSelected(applications){
 // Expected total:
 // 140000
 
-function getTotalSalary(applications){
-   let allAPP =  applications.map((e) => e.salary );
-      return allAPP.reduce((acc, dec)=> acc+dec);
+function getTotalSalary(applications) {
+    return applications.reduce((acc, dec) => acc.salary + dec.salary);
 }
 
 console.log(getTotalSalary(applications));
