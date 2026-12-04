@@ -63,3 +63,12 @@ function incSalary(arr) {
 // Expected output:
 // ["Rahul", "Priya"]
 // Constraint: You must use both `filter()` and `map()`.
+
+function getFrontendApplicants(applications) {
+    let frontend = applications.filter((applications) => applications.role === "Frontend");
+    return frontend.map((frontend) => {
+        return frontend.name;
+    });
+}
+
+// console.log(getFrontendApplicants(applications));
