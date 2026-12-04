@@ -174,4 +174,28 @@ function getRejectedNames(applications) {
 }
 
 
-console.log(getRejectedNames(applications));
+// console.log(getRejectedNames(applications));
+
+
+
+// Problem 10/10 — Final Challenge 🧠
+// Create a function named `getSelectedFrontendSalary(applications)`.
+
+// Requirements:
+// 1. Select only those applicants who applied for a Frontend role.
+// 2. From that group, keep only those applicants whose status is 'Selected'.
+// 3. Return the total of their salaries.
+// Expected output:
+// 55500
+
+// Constraints: You must use `filter()` and `reduce()`.
+
+
+function getSelectedFrontendSalary(applications) {
+    let frontend = applications.filter((e) => (e.role === "Frontend") && (e.status === "Selected"));
+    return frontend.reduce((acc, applicant) => acc + applicant.salary,
+        0
+    );
+}
+
+console.log(getSelectedFrontendSalary(applications));
