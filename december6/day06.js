@@ -72,3 +72,28 @@ function getFrontendApplicants(applications) {
 }
 
 // console.log(getFrontendApplicants(applications));
+
+
+
+
+
+
+
+
+
+
+// /Problem 4/10 — Find Applicant
+// Create a findApplicant(applications, id) function that returns the applicant without the given id.
+
+// Expected:
+// findApplicant(applications, 103);
+// Output: Priya's complete object.
+// Constraint: find() must be used.
+// First try yourself.
+
+function findApplicant(applications, id){
+    return applications.find((e) => e.id === id);
+}
+
+console.log(findApplicant(applications, 103))
+
