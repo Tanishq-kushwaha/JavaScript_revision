@@ -139,4 +139,21 @@ function getTotalSalary(applications) {
     );
 }
 
-console.log(getTotalSalary(applications));
+// console.log(getTotalSalary(applications));
+
+// Problem 8/10 — Highest Salary
+// Create a function named `getHighestSalary(applications)`.
+
+// Requirements:
+// - Return the highest salary among all applicants.
+// - Use `reduce()`.
+// - Expected output: 35000
+// You must use only one `reduce()` call this time.
+
+function getHighestSalary(applications){
+     return applications.reduce((acc, applicant) => acc < applicant.salary ? applicant.salary : acc , 0 
+    );
+}
+
+
+console.log(getHighestSalary(applications));
