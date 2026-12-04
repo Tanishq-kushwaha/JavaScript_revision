@@ -21,4 +21,33 @@ function getSelectedApplications(applications) {
     return applications.filter((application) => application.status === "Selected");
 }
 
-console.log(getSelectedApplications(applications));
+// console.log(getSelectedApplications(applications));
+
+
+
+// Problem 2/10 — Salary Increase
+// Increase the salary of the selected applicants by 10% and return a new array.
+
+// Expected:
+// - Rahul: 25000 → 27500
+// - Priya: 28000 → 30800
+// - Ravi: 35000 → 38500
+// Constraints:
+// 1. Use `map()`.
+// 2. The original `applications` array and the original salaries must remain unchanged.
+// 3. All other properties of each applicant (id, name, role, status) must be preserved.
+
+
+function incSalary(arr){
+   let applicants = getSelectedApplications(arr);
+ const updated = applicants.map(applicant => {
+    return updatedApplicant = {
+    ...applicant,
+    salary: applicant.salary * 1.1
+};
+});
+   
+    return updated;
+}
+
+console.log(incSalary(applications));
