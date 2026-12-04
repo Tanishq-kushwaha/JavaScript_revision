@@ -110,3 +110,32 @@ function hasPendingApplication(applications){
 }
 
 // console.log(hasPendingApplication(applications));
+
+
+
+// Problem 6/10 — All Applicants Selected?
+// create areAllSelected(applications) function.
+// Requirement: If the status of all applicants is "Selected", then true should be returned.
+// Constraint: Every() must be used.
+
+function areAllSelected(applications){
+    return applications.every((e) => e.status === "Selected");
+}
+
+// console.log(areAllSelected(applications));
+
+
+// Problem 7/10 — Total Salary
+// Create a getTotalSalary(applications) function.
+// Requirements:
+// - Make a total return of the salary of all the applicants.
+// - By using reduce().
+// Expected total:
+// 140000
+
+function getTotalSalary(applications){
+   let allAPP =  applications.map((e) => e.salary );
+      return allAPP.reduce((acc, dec)=> acc+dec);
+}
+
+console.log(getTotalSalary(applications));
