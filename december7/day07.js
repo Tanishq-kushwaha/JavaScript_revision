@@ -111,7 +111,7 @@ const employee = {
 };
 
 
-const {name, ...details} = employee;
+const { name, ...details } = employee;
 
 // console.log(name);
 // console.log(details);
