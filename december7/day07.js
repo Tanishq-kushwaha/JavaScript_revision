@@ -53,5 +53,14 @@ const student = {
 
 student.course.semester = 4;
 student.course.name = "Computer Science";
-console.log(student.course.name);
-console.log(student.course.semester);
+// console.log(student.course.name);
+// console.log(student.course.semester);
+
+
+// Problem 6
+Is object se name aur role ko destructuring karke alag variables mein extract karo:
+const applicant = {
+    name: "Aman",
+    role: "Backend Developer",
+    experience: 2
+};
