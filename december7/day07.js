@@ -9,11 +9,44 @@ let jobApplicant = {
 // console.log(jobApplicant["status"]);
 
 
-let key = "role";
-console.log(jobApplicant[key]);
-console.log(jobApplicant.key);
+// let key = "role";
+// console.log(jobApplicant[key]);
+// console.log(jobApplicant.key);
 
 
-jobApplicant.status = "Selected";
+// jobApplicant.status = "Selected";
 
-console.log(jobApplicant.status);
+// console.log(jobApplicant.status);
+
+
+
+// Problem 4 — Nested Objects
+// Ab object ke andar ek aur object rakhenge.
+
+// Example:
+
+const student = {
+    name: "Rahul",
+    course: {
+        name: "Diploma IT",
+        semester: 3
+    }
+};
+
+
+// Tumhara task:
+// 1. Student ka naam print karo.
+// 2. Course ka naam print karo.
+// 3. Semester print karo.
+
+// console.log(student.name);
+// console.log(student.course.name);
+// console.log(student.course.semester);
+
+
+// Problem 5 — Nested object update
+// Ab isi student object mein:
+// - course.semester ko 4 karo.
+// - course.name ko "Computer Science" karo.
+// - Dono updated values print karo.
+// Condition: Existing object ko update karna hai, naya object nahi banana
