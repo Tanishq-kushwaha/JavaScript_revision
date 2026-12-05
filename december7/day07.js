@@ -58,9 +58,21 @@ student.course.name = "Computer Science";
 
 
 // Problem 6
-Is object se name aur role ko destructuring karke alag variables mein extract karo:
+// Is object se name aur role ko destructuring karke alag variables mein extract karo:
+
+
 const applicant = {
     name: "Aman",
     role: "Backend Developer",
     experience: 2
 };
+
+// Phir dono variables print karo.
+
+const {name, role} = applicant;
+
+// console.log(name);
+// console.log(role);
+
+
+// Problem 7 — Renaming during destructuring
