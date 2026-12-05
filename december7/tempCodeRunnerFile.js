@@ -1,2 +1,2 @@
-console.log(jobApplicant.name);
-// console.log(jobApplicant["status"]);
+console.log(student.course.name);
+console.log(student.course.semester);

@@ -50,3 +50,8 @@ const student = {
 // - course.name ko "Computer Science" karo.
 // - Dono updated values print karo.
 // Condition: Existing object ko update karna hai, naya object nahi banana
+
+student.course.semester = 4;
+student.course.name = "Computer Science";
+console.log(student.course.name);
+console.log(student.course.semester);
