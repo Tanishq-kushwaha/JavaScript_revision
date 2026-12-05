@@ -17,7 +17,7 @@ const applications = [
 // 4. Return the updated array.
 
 function updateRole(applications) {
-    let updated = applications.map((e) => {
+    const updated = applications.map((e) => {
         if (e.role === "Frontend") {
             let copy = { ...e };
             copy.role = "Full Stack Developer";
@@ -29,5 +29,5 @@ function updateRole(applications) {
     return updated;
 }
 
+console.log(applications);
 console.log(updateRole(applications));
-console.log()
