@@ -22,7 +22,7 @@ function updateRole(applications) {
             let copy = { ...e };
             copy.role = "Full Stack Developer";
             return copy;
-        }else{
+        } else {
             return e;
         }
     });
