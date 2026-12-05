@@ -79,4 +79,26 @@ const applicant = {
 
 const { name: applicantName, role } = applicant;
 
-console.log(applicantName);
+// console.log(applicantName);
+
+
+const original = {
+    name: "Rahul",
+    skills: {
+        primary: "JavaScript"
+    }
+};
+
+const copy = { ...original };
+
+copy.name = "Aman";
+copy.skills.primary = "Python";
+
+
+copy.skills = {
+    primary: "Java"
+};
+
+
+// console.log(original.name);
+// console.log(original.skills.primary);  
