@@ -69,10 +69,14 @@ const applicant = {
 
 // Phir dono variables print karo.
 
-const {name, role} = applicant;
+// const {name, role} = applicant;
 
 // console.log(name);
 // console.log(role);
 
 
 // Problem 7 — Renaming during destructuring
+
+const { name: applicantName, role } = applicant;
+
+console.log(applicantName);
