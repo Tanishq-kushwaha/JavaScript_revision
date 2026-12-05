@@ -118,15 +118,28 @@ const {name, ...details} = employee;
 
 // Problem 11 — Predict first
 
-const student = {
+const student2 = {
     name: "Aman",
     course: {
         name: "Diploma IT"
     }
 };
 
-// console.log(student.course?.name);
-// console.log(student.address?.city);
+// console.log(student2.course?.name);
+// console.log(student2.address?.city);
 
 
 // Problem 12 — Important edge case
+
+
+// Problem 12 — Important edge case
+// Predict karo:
+const student = {
+    name: "Aman",
+    address: null
+};
+
+// console.log(student.address?.city);
+// console.log(student.address.city);
+
+
