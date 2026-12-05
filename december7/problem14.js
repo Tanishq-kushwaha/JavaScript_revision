@@ -19,10 +19,15 @@ const applications = [
 function updateRole(applications) {
     let updated = applications.map((e) => {
         if (e.role === "Frontend") {
-            let copy = { ...applications };
+            let copy = { ...e };
             copy.role = "Full Stack Developer";
-
+            return copy;
+        }else{
+            return e;
         }
     });
-
+    return updated;
 }
+
+console.log(updateRole(applications));
+console.log()
