@@ -31,5 +31,5 @@ function updateStatus(applications) {
     return approve;
 }
 
-console.log(updateStatus(applications));
 console.log(applications);
+console.log(updateStatus(applications));
