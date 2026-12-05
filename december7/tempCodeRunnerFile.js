@@ -1,2 +1,2 @@
-console.log(student.course.name);
-console.log(student.course.semester);
+student.course.semester = 4;
+// student.course.name = "Computer Science";

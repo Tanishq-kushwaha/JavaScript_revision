@@ -25,7 +25,7 @@ let jobApplicant = {
 
 // Example:
 
-const student = {
+const student1 = {
     name: "Rahul",
     course: {
         name: "Diploma IT",
@@ -51,8 +51,8 @@ const student = {
 // - Dono updated values print karo.
 // Condition: Existing object ko update karna hai, naya object nahi banana
 
-student.course.semester = 4;
-student.course.name = "Computer Science";
+// student.course.semester = 4;
+// student.course.name = "Computer Science";
 // console.log(student.course.name);
 // console.log(student.course.semester);
 
@@ -102,3 +102,31 @@ copy.skills = {
 
 // console.log(original.name);
 // console.log(original.skills.primary);  
+
+const employee = {
+    name: "Rahul",
+    role: "Frontend Developer",
+    experience: 2,
+    salary: 30000
+};
+
+
+const {name, ...details} = employee;
+
+// console.log(name);
+// console.log(details);
+
+// Problem 11 — Predict first
+
+const student = {
+    name: "Aman",
+    course: {
+        name: "Diploma IT"
+    }
+};
+
+// console.log(student.course?.name);
+// console.log(student.address?.city);
+
+
+// Problem 12 — Important edge case
