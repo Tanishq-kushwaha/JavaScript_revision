@@ -29,5 +29,5 @@ function updateRole(applications) {
     return updated;
 }
 
-console.log(applications);
-console.log(updateRole(applications));
+// console.log(applications);
+// console.log(updateRole(applications));
