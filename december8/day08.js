@@ -77,3 +77,27 @@ const b = counter();
 
 
 // Predict all three outputs.
+
+
+
+// Snippet 5/5 — Scope + Shadowing
+let value = 100;
+
+function test() {
+    let value = 200;
+
+    function inner() {
+        console.log(value);
+    }
+
+    return inner;
+}
+
+const result = test();
+result();
+
+
+// Batao:
+// 1. Output kya hoga?
+// 2. test() finish hone ke baad bhi inner() value access kaise kar raha hai?
+// 3. Global value = 100 kyun print nahi hoga?
