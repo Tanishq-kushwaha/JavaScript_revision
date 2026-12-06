@@ -20,3 +20,18 @@
 
 
 
+
+// Snippet 2/5 — Hoisting
+function test() {
+    console.log(a);
+    var a = 50;
+    console.log(a);
+}
+
+test();
+
+
+// Predict karo:
+// 1. First output?
+// 2. Second output?
+// 3. Error aayega ya nahi?
