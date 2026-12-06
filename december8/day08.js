@@ -22,16 +22,35 @@
 
 
 // Snippet 2/5 — Hoisting
-function test() {
-    console.log(a);
-    var a = 50;
-    console.log(a);
-}
+// function test() {
+//     console.log(a);
+//     var a = 50;
+//     console.log(a);
+// }
 
-test();
+// test();
 
 
 // Predict karo:
 // 1. First output?
 // 2. Second output?
 // 3. Error aayega ya nahi?
+
+
+
+
+
+// Snippet 3/5 — Temporal Dead Zone
+function test() {
+    console.log(a);
+    let a = 50;
+    console.log(a);
+}
+
+test();
+
+
+// Batao:
+// 1. First console.log() kya karega?
+// 2. Second console.log() execute hoga?
+// 3. Error ka exact type kya hoga?
