@@ -47,10 +47,33 @@ function test() {
     console.log(a);
 }
 
-test();
+// test();
 
 
 // Batao:
 // 1. First console.log() kya karega?
 // 2. Second console.log() execute hoga?
 // 3. Error ka exact type kya hoga?
+
+
+
+
+// Snippet 4/5 — Closure
+function counter() {
+    let count = 0;
+
+    return function () {
+        count++;
+        return count;
+    };
+}
+
+const a = counter();
+const b = counter();
+
+// console.log(a());
+// console.log(a());
+// console.log(b());
+
+
+// Predict all three outputs.
