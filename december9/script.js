@@ -20,5 +20,12 @@ console.log(para[1].textContent);
 
 // Step 5 — classList
 
-heading.classList.add("active");
+// heading.classList.add("active");
 
+
+heading.classList.add("active");
+heading.classList.toggle("dark");
+heading.classList.toggle("dark");
+
+console.log(heading.classList.contains("active"));
+console.log(heading.classList.contains("dark"));
