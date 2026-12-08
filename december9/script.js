@@ -23,9 +23,15 @@ console.log(para[1].textContent);
 // heading.classList.add("active");
 
 
-heading.classList.add("active");
-heading.classList.toggle("dark");
-heading.classList.toggle("dark");
+// heading.classList.add("active");
+// heading.classList.toggle("dark");
+// heading.classList.toggle("dark");
 
-console.log(heading.classList.contains("active"));
-console.log(heading.classList.contains("dark"));
+// console.log(heading.classList.contains("active"));
+// console.log(heading.classList.contains("dark"));
+
+// Task: #title element ko select karo aur check karo ki usmein active class hai ya nahi. Agar nahi hai, toh add karo.
+
+// if(!heading.classList.contains("active")){
+//   heading.classList.add("active");   
+// }
