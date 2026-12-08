@@ -61,3 +61,13 @@ h2.textContent = "My Projects";
 
 parentDiv.appendChild(h2);
 
+// Next challenge: remove()
+// HTML:
+// <ul id="tasks">
+//     <li>Learn JavaScript</li>
+//     <li>Practice DOM</li>
+//     <li>Build Projects</li>
+// </ul>
+
+
+// Task: JavaScript se sirf "Practice DOM" wala <li> remove karo.
