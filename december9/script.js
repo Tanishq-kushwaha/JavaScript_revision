@@ -1,7 +1,7 @@
 const heading = document.querySelector("#title");
 heading.textContent = "DOM Master";
 
-console.log(heading.textContent);
+// console.log(heading.textContent);
 
 
 
@@ -14,8 +14,8 @@ const para = document.querySelectorAll(".message");
 
 para[1].textContent = "I am learning DOM";
 
-console.log(para[0].textContent);
-console.log(para[1].textContent);
+// console.log(para[0].textContent);
+// console.log(para[1].textContent);
 
 
 // Step 5 — classList
@@ -45,4 +45,19 @@ console.log(para[1].textContent);
 // console.log(link.getAttribute("href"));
 
 // Next step — createElement()
+
+const newPara = document.createElement("p");
+newPara.textContent = "Hello DOM";
+
+document.body.append(newPara);
+
+
+// Task: JavaScript se ek <h2> element create karo, uska text "My Projects" set karo aur container ke andar append karo.
+
+const h2 = document.createElement("h2");
+const parentDiv = document.querySelector("#container");
+
+h2.textContent = "My Projects";
+
+parentDiv.appendChild(h2);
 
