@@ -128,7 +128,7 @@ btn.addEventListener("click", () => {
 
 function addTask(task) {
     task = task.trim();
-    if(task === "") return "Empity value";
+    if (task === "") return alert("Please enter a task");
     let list = document.createElement("li");
     let removeBtn = document.createElement("button");
     removeBtn.textContent = "Remove Task";
@@ -137,6 +137,6 @@ function addTask(task) {
     list.appendChild(removeBtn);
 
     removeBtn.addEventListener("click", () => {
-      list.remove();
+        list.remove();
     });
 }
