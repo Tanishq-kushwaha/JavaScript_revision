@@ -33,5 +33,16 @@ console.log(para[1].textContent);
 // Task: #title element ko select karo aur check karo ki usmein active class hai ya nahi. Agar nahi hai, toh add karo.
 
 // if(!heading.classList.contains("active")){
-//   heading.classList.add("active");   
+//   heading.classList.add("active");
 // }
+
+// const link = document.querySelector("#link");
+
+// console.log(link.getAttribute("href"));
+
+// link.setAttribute("href", "www.google.com");
+
+// console.log(link.getAttribute("href"));
+
+// Next step — createElement()
+
