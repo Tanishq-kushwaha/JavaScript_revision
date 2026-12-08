@@ -71,3 +71,28 @@ parentDiv.appendChild(h2);
 
 
 // Task: JavaScript se sirf "Practice DOM" wala <li> remove karo.
+const list = document.querySelectorAll("li");
+
+list[1].remove();
+
+// console.log(list[1]);
+
+// console.log(document.querySelectorAll("li").length);
+// console.log(list.length);
+
+
+// Dynamic list rendering
+// Ab hum ek chhota practical task banayenge:
+
+// JavaScript array:
+const tasks = ["Learn JS", "Practice DOM", "Build Project"];
+let lists = document.querySelector("#tasks")
+
+// Goal: Is array ke har item ko automatically <li> bana kar <ul> ke andar render karna.
+
+for(let i = 0; i < tasks.length; i++){
+    let list = document.createElement("li");
+    list.textContent = tasks[i];
+    lists.appendChild(list);
+}
+
