@@ -16,3 +16,9 @@ para[1].textContent = "I am learning DOM";
 
 console.log(para[0].textContent);
 console.log(para[1].textContent);
+
+
+// Step 5 — classList
+
+heading.classList.add("active");
+
