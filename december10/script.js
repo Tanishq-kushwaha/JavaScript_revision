@@ -44,7 +44,8 @@ function addTask(task) {
 
 tasks.addEventListener("click", (event) => {
    if(event.target.tagName === "BUTTON"){
-    console.log
+    event.target.parentElement.remove();
+    console.log("remove btn clicked!");
    }
 })
 
