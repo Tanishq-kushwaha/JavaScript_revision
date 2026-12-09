@@ -43,9 +43,17 @@ function addTask(task) {
 }
 
 tasks.addEventListener("click", (event) => {
-   if(event.target.tagName === "BUTTON"){
-    event.target.parentElement.remove();
-    console.log("remove btn clicked!");
-   }
+    if (event.target.tagName === "BUTTON") {
+        event.target.parentElement.remove();
+        console.log("remove btn clicked!");
+    }
 })
+
+
+const link = document.querySelector("#googleLink");
+
+link.addEventListener("click", (event) => {
+    event.preventDefault();
+    console.log("Link clicked");
+});
 
