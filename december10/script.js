@@ -1,14 +1,47 @@
-const parent = document.querySelector("#parent");
-const child = document.querySelector("#child");
+// const parent = document.querySelector("#parent");
+// const child = document.querySelector("#child");
 
-parent.addEventListener("click", (event) => {
-    console.log("Parent clicked");
-    console.log("Target:", event.target);
-    console.log("Current Target:", event.currentTarget);
+// parent.addEventListener("click", (event) => {
+//     console.log("Parent clicked");
+//     console.log("Target:", event.target);
+//     console.log("Current Target:", event.currentTarget);
+// });
+
+// child.addEventListener("click", (event) => {
+//     console.log("Child clicked");
+//     console.log("Target:", event.target);
+//     console.log("Current Target:", event.currentTarget);
+// });
+
+
+
+
+
+
+
+
+const input = document.querySelector("#taskInput");
+const btn = document.querySelector("#addBtn");
+const lists = document.querySelector("#tasks");
+
+btn.addEventListener("click", () => {
+    let task = input.value;
+    addTask(task);
+    input.value = "";
 });
 
-child.addEventListener("click", (event) => {
-    console.log("Child clicked");
-    console.log("Target:", event.target);
-    console.log("Current Target:", event.currentTarget);
-});
+
+function addTask(task) {
+    task = task.trim();
+    if (task === "") return alert("Please enter a task");
+    let list = document.createElement("li");
+    let removeBtn = document.createElement("button");
+    removeBtn.textContent = "Remove Task";
+    list.textContent = task;
+    lists.appendChild(list);
+    list.appendChild(removeBtn);
+
+    removeBtn.addEventListener("click", () => {
+        list.remove();
+    });
+}
