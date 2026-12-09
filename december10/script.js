@@ -53,7 +53,7 @@ tasks.addEventListener("click", (event) => {
 const link = document.querySelector("#googleLink");
 
 link.addEventListener("click", (event) => {
-    event.preventDefault();
+    event.preventDefault(); //restrict default behavior
     console.log("Link clicked");
 });
 
