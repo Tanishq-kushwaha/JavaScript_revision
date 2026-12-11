@@ -8,17 +8,19 @@ const usernameError = document.querySelector("#usernameError");
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (validateEmail(email.value) && validateUsername(username.value)) {
-        console.log("Form submitted");
-        usernameError.textContent = ""; 
-    }
-    else {
         if (!validateUsername(username.value)) {
-            usernameError.textContent = "invalid email";
+            usernameError.textContent = "invalid username";
         } else {
              usernameError.textContent = "";
         }
-    }
+
+        if(!validateEmail(email.value)){
+            emailError.textContent = "invalid email";
+        }else{
+            emailError.textContent = ""
+        }
+
+      
 });
 
 
