@@ -6,7 +6,8 @@ const usernameError = document.querySelector("#usernameError");
 const email = document.querySelector("#email");
 const emailError = document.querySelector("#emailError");
 //age
-const age = document
+const age = document.querySelector("#age");
+const ageError = document.querySelector("#ageError");
 
 
 
@@ -25,7 +26,13 @@ form.addEventListener("submit", (event) => {
         emailError.textContent = ""
     }
 
-    if (validateEmail(email.value) && validateUsername(username.value)) {
+    if(!validateAge(age.value)){
+        ageError.textContent = "Age must be between 18 and 60";
+    }else{
+        ageError.textContent = "";
+    }
+
+    if (validateEmail(email.value) && validateUsername(username.value) && validateAge(age.value)) {
         console.log("Form submitted");
     }
 });
@@ -53,7 +60,7 @@ function validateEmail(email) {
 
 
 function validateAge(age) {
-    const ageValue = Number(age.value);
+    const ageValue = Number(age);
     if (ageValue >= 18 && ageValue <= 60) {
         return true;
     } else {

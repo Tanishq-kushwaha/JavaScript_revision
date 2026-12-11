@@ -10,12 +10,12 @@
 <body>
     <form id="registerForm">
         <input id="username" type="text" placeholder="text">
-        <p id="usernameError"></p>
+        <p id="usernameError" aria-live="polite"></p>
         <br>
         <input type="email" id="email" required placeholder="Email">
         <p id="emailError"></p>
         <br>
-        <input type="number" id="age" min="18" max="60" required>
+        <input type="number" id="age" placeholder="Age">
         <p id="ageError"></p>
         <br>
         <button type="submit">Register</button>
