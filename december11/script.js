@@ -20,7 +20,9 @@ form.addEventListener("submit", (event) => {
             emailError.textContent = ""
         }
 
-      
+        if(validateEmail(email.value) && validateUsername(username.value)){
+            console.log("Form submitted");
+        }
 });
 
 
