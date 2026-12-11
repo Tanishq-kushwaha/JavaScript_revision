@@ -6,3 +6,11 @@ form.addEventListener("submit", (event) => {
     console.log("Form submitted");
     console.log(username.value);
 });
+
+
+
+function validateUsername(username) {
+    username = username.trim();
+    if (username === "") return false;
+        return true;
+}
