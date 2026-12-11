@@ -1,5 +1,6 @@
 const form = document.querySelector("#registerForm");
 const username = document.querySelector("#username");
+const email = document.querySelector("#email");
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
