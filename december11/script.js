@@ -2,10 +2,19 @@ const form = document.querySelector("#registerForm");
 const username = document.querySelector("#username");
 const email = document.querySelector("#email");
 
+
+
+
 form.addEventListener("submit", (event) => {
     event.preventDefault();
-    console.log("Form submitted");
-    console.log(username.value);
+    if (validateEmail(email.value) && validateUsername(username.value)) {
+        console.log("Form submitted");
+        console.log(username.value);
+        console.log(email.value);
+    }
+    else {
+        console.log("invalid email or username!");
+    }
 });
 
 
