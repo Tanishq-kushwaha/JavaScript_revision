@@ -9,15 +9,26 @@
 
 <body>
     <form id="registerForm">
-        <input id="username" type="text" placeholder="text">
+        <input id="username" type="text" placeholder="text" aria-describedby="usernameError">
         <p id="usernameError" aria-live="polite"></p>
+
+
         <br>
-        <input type="email" id="email" required placeholder="Email">
-        <p id="emailError"></p>
+
+
+        <input type="email" id="email" required placeholder="Email" aria-describedby="emailError">
+        <p id="emailError" aria-live="polite"></p>
+
+
         <br>
-        <input type="number" id="age" placeholder="Age">
-        <p id="ageError"></p>
+
+
+
+        <input type="number" id="age" placeholder="Age" aria-describedby="ageError">
+        <p id="ageError" aria-live="polite"></p>
         <br>
+
+
         <button type="submit">Register</button>
     </form>
 

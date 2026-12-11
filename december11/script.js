@@ -16,20 +16,26 @@ form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!validateUsername(username.value)) {
         usernameError.textContent = "invalid username";
+        username.setAttribute("aria-invalid", "true");
     } else {
         usernameError.textContent = "";
+        username.setAttribute("aria-invalid", "false")
     }
 
     if (!validateEmail(email.value)) {
         emailError.textContent = "invalid email";
+        email.setAttribute("aria-invalid", "true");
     } else {
         emailError.textContent = ""
+        email.setAttribute("aria-invalid", "false");
     }
 
     if(!validateAge(age.value)){
         ageError.textContent = "Age must be between 18 and 60";
+        age.setAttribute("aria-invalid", "true");
     }else{
         ageError.textContent = "";
+        age.setAttribute("aria-invalid", "false");
     }
 
     if (validateEmail(email.value) && validateUsername(username.value) && validateAge(age.value)) {
