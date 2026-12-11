@@ -1,28 +1,33 @@
 const form = document.querySelector("#registerForm");
+//username
 const username = document.querySelector("#username");
+const usernameError = document.querySelector("#usernameError");
+//email 
 const email = document.querySelector("#email");
 const emailError = document.querySelector("#emailError");
-const usernameError = document.querySelector("#usernameError");
+//age
+const age = document
+
 
 
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
-        if (!validateUsername(username.value)) {
-            usernameError.textContent = "invalid username";
-        } else {
-             usernameError.textContent = "";
-        }
+    if (!validateUsername(username.value)) {
+        usernameError.textContent = "invalid username";
+    } else {
+        usernameError.textContent = "";
+    }
 
-        if(!validateEmail(email.value)){
-            emailError.textContent = "invalid email";
-        }else{
-            emailError.textContent = ""
-        }
+    if (!validateEmail(email.value)) {
+        emailError.textContent = "invalid email";
+    } else {
+        emailError.textContent = ""
+    }
 
-        if(validateEmail(email.value) && validateUsername(username.value)){
-            console.log("Form submitted");
-        }
+    if (validateEmail(email.value) && validateUsername(username.value)) {
+        console.log("Form submitted");
+    }
 });
 
 
@@ -43,5 +48,15 @@ function validateEmail(email) {
     }
     else {
         return true;
+    }
+}
+
+
+function validateAge(age) {
+    const ageValue = Number(age.value);
+    if (ageValue >= 18 && ageValue <= 60) {
+        return true;
+    } else {
+        return false;
     }
 }
