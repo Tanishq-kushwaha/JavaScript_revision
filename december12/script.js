@@ -16,6 +16,10 @@ btn.addEventListener("click", () => {
 function addTask(task) {
     task = task.trim();
     if (task === "") return alert("Please enter a task");
+
+    tasks.push(task);
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+    
     let list = document.createElement("li");
     let removeBtn = document.createElement("button");
     removeBtn.textContent = "Remove Task";
