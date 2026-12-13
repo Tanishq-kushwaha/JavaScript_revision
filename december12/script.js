@@ -29,5 +29,6 @@ function addTask(task) {
 
     removeBtn.addEventListener("click", () => {
         list.remove();
+        tasks =  list;
     });
 }
