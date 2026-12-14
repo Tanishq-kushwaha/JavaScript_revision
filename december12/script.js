@@ -32,7 +32,14 @@ function addTask(task) {
 
 // Reload persistence
 const savedTask = localStorage.getItem("tasks");
-const savedTasks = JSON.parse(savedTask) || [];
+let savedTasks;
+
+try {
+    const parsedTasks = JSON.parse(savedTask);
+    savedTasks = Array.isArray(parsedTasks) ? parsedTasks : [];
+} catch (e) {
+    savedTasks = [];
+}
 
 tasks = savedTasks;
 
@@ -52,7 +59,7 @@ function renderTask(task) {
 
 
 
-        removeBtn.addEventListener("click", () => {
+    removeBtn.addEventListener("click", () => {
         const index = tasks.indexOf(task);
         task.trim();
         if (index === -1) {
@@ -64,3 +71,6 @@ function renderTask(task) {
         }
     });
 }
+
+
+
