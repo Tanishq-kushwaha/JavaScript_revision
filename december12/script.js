@@ -32,7 +32,7 @@ function addTask(task) {
 
 // Reload persistence
 const savedTask = localStorage.getItem("tasks");
-const savedTasks = JSON.parse(savedTask);
+const savedTasks = JSON.parse(savedTask) || [];
 
 tasks = savedTasks;
 
