@@ -14,12 +14,35 @@ btn.addEventListener("click", () => {
 
 
 function addTask(task) {
-    task = task.trim();
+
+
+
     if (task === "") return alert("Please enter a task");
+
+    renderTask(task);
 
     tasks.push(task);
     localStorage.setItem("tasks", JSON.stringify(tasks));
 
+
+
+}
+
+
+
+// Reload persistence
+const savedTask = localStorage.getItem("tasks");
+const savedTasks = JSON.parse(savedTask);
+
+tasks = savedTasks;
+
+savedTasks.forEach((task) => {
+    renderTask(task);
+});
+
+
+
+function renderTask(task) {
     let list = document.createElement("li");
     let removeBtn = document.createElement("button");
     removeBtn.textContent = "Remove Task";
@@ -27,8 +50,11 @@ function addTask(task) {
     lists.appendChild(list);
     list.appendChild(removeBtn);
 
-    removeBtn.addEventListener("click", () => {
+
+
+        removeBtn.addEventListener("click", () => {
         const index = tasks.indexOf(task);
+        task.trim();
         if (index === -1) {
             return "This task is not availabale.";
         } else {
