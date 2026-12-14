@@ -19,7 +19,7 @@ function addTask(task) {
 
     tasks.push(task);
     localStorage.setItem("tasks", JSON.stringify(tasks));
-    
+
     let list = document.createElement("li");
     let removeBtn = document.createElement("button");
     removeBtn.textContent = "Remove Task";
@@ -28,7 +28,13 @@ function addTask(task) {
     list.appendChild(removeBtn);
 
     removeBtn.addEventListener("click", () => {
-        list.remove();
-        tasks =  list;
+        const index = tasks.indexOf(task);
+        if (index === -1) {
+            return "This task is not availabale.";
+        } else {
+            list.remove();
+            tasks.splice(index, 1);
+            localStorage.setItem("tasks", JSON.stringify(tasks));
+        }
     });
 }
