@@ -8,24 +8,17 @@ const status = document.querySelector("#status");
 //     }, 2000);
 // });
 
-// Promise.resolve(10)
-//     .then((value) => {
-//         console.log(value);
-//         return value * 2;
-//     })
-//     .then((value) => {
-//         console.log(value);
-//     })
-//     .then((value)=>{
-//         console.log(value);
-//     });
+
 
 function getNumber() {
     return Promise.resolve(10);
 }
 
 async function showResult() {
-    
+    const response = await getNumber();
+     console.log(response * 2);
 }
 
-showResult();
+const result = showResult();
+// console.log(result);
+result.then((value) => console.log("Final result:", value));
