@@ -10,15 +10,26 @@ const status = document.querySelector("#status");
 
 
 
-function getNumber() {
-    return Promise.resolve(10);
+// function getNumber() {
+//     return Promise.resolve(10);
+// }
+
+// async function showResult() {
+//     const response = await getNumber();
+//     return (response * 2);
+// }
+
+// const result = showResult();
+// // console.log(result);
+// result.then((value) => console.log("Final result:", value));
+
+async function getData() {
+    try {
+        const result = await Promise.reject("Server error");
+        console.log(result);
+    } catch (error) {
+        console.log("Handled:", error);
+    }
 }
 
-async function showResult() {
-    const response = await getNumber();
-     console.log(response * 2);
-}
-
-const result = showResult();
-// console.log(result);
-result.then((value) => console.log("Final result:", value));
+getData();
