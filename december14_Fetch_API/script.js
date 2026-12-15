@@ -34,4 +34,12 @@ fetch(url)
         status.textContent = `Error : ${error.message}`;
     });
 
+function search(){
+  let input = searchInput.value.trim();
+  input = encodeURIComponent(input);
+  console.log(`https://rickandmortyapi.com/api/character/?name=${input}`)
+}
 
+searchBtn.addEventListener("click", (event)=>{
+    search();
+});
