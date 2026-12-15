@@ -16,6 +16,7 @@ fetch(url)
     })
     .then((result) => {
         console.log(result);
+        status.textContent = "Loding...."
 
         for(let i = 0; i< result.results.length; i++ ){
             let name = result.results[i].name;
