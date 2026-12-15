@@ -8,7 +8,7 @@ const userList = document.querySelector("#userList");
 const url = "https://rickandmortyapi.com/api/character";
 
 
-
+fetchCharacters(url);
 
 
 function search() {
@@ -18,6 +18,7 @@ function search() {
 }
 
 function fetchCharacters(url) {
+    userList.innerHTML = "";
     status.textContent = "Loding...."
     fetch(url)
         .then((response) => {
@@ -46,5 +47,6 @@ function fetchCharacters(url) {
 }
 
 searchBtn.addEventListener("click", (event) => {
-    search();
+   const searchUrl =  search();
+   fetchCharacters(searchUrl);
 });
