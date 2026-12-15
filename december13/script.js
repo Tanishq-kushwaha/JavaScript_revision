@@ -67,6 +67,3 @@ startBtn.addEventListener("click", () => {
 // }
 
 // showUser();
-
-
-
