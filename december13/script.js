@@ -6,7 +6,7 @@ startBtn.addEventListener("click", () => {
     startBtn.disabled = true;
 
 
-    simulateTask()
+    simulateTask(true)
         .then((result) => {
             status.textContent = result;
 
@@ -21,11 +21,11 @@ startBtn.addEventListener("click", () => {
 });
 
 
-async function simulateTask() {
-
+ function simulateTask(value) {
+   
 
     return new Promise((resolve, reject) => {
-        const success = true;
+        let success = value;
 
         setTimeout(() => {
             if (success) {
