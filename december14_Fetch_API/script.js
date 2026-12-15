@@ -17,13 +17,17 @@ fetch(url)
     })
     .then((result) => {
         console.log(result);
-
+       if(result.results.length === 0) {
+        status.textContent = "No characters found";
+       }else{
         for(let i = 0; i< result.results.length; i++ ){
             let name = result.results[i].name;
             let li = document.createElement('li');
             li.textContent = name;
             userList.appendChild(li);
         }
+        status.textContent = "Characters loaded successfully!";
+    }
     })
     .catch((error) => {
         // console.log("Error", error.message);
