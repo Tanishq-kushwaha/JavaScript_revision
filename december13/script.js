@@ -6,6 +6,20 @@ startBtn.addEventListener("click", () => {
 });
 
 
-function simulateTask(){
-    
+async function simulateTask() {
+
+    const fetchUserData = new Promise((resolve, reject) => {
+        const success = true;
+
+        setTimeout(() => {
+            if (success) {
+                resolve();
+            } else {
+                reject();
+            }
+        }, 2000);
+    });
+
 }
+
+
