@@ -8,11 +8,15 @@ startBtn.addEventListener("click", () => {
     simulateTask()
         .then((result) => {
             status.textContent = result;
+
         })
         .catch((error) => {
             status.textContent = `Error: ${error}`;
+        })
+        .finally(()=>{
+             startBtn.disabled = false;
         });
-
+   
 });
 
 
@@ -20,6 +24,7 @@ async function simulateTask() {
 
     return new Promise((resolve, reject) => {
         const success = true;
+        startBtn.disabled = true;
 
         setTimeout(() => {
             if (success) {
@@ -29,6 +34,7 @@ async function simulateTask() {
             }
         }, 2000);
     });
+   
 }
 
 
