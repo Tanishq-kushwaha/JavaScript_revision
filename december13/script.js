@@ -22,7 +22,7 @@ startBtn.addEventListener("click", () => {
 
 
  function simulateTask(value) {
-   
+
 
     return new Promise((resolve, reject) => {
         let success = value;
@@ -37,5 +37,36 @@ startBtn.addEventListener("click", () => {
     });
 
 }
+
+
+
+
+
+// function getUser() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             resolve({ id: 1, name: "Tanishq" });
+//         }, 1000);
+//     });
+// }
+
+
+
+// async function user() {
+//     return getUser();
+// }
+
+
+// async function showUser() {
+//       try {
+//        let object =  await user();
+//         console.log(object.name);
+//     } catch (e) {
+//         console.log(e);
+//     }
+// }
+
+// showUser();
+
 
 
