@@ -7,17 +7,18 @@ const userList = document.querySelector("#userList");
 
 const url = "https://rickandmortyapi.com/api/character";
 
-status.textContent = "Loding...."
+
 
 
 
 function search() {
     let input = searchInput.value.trim();
     input = encodeURIComponent(input);
-    console.log(`https://rickandmortyapi.com/api/character/?name=${input}`)
+    return `https://rickandmortyapi.com/api/character/?name=${input}`;
 }
 
 function fetchCharacters(url) {
+    status.textContent = "Loding...."
     fetch(url)
         .then((response) => {
             if (!response.ok) throw new Error(`HTTP Error : ${response.status}`);
