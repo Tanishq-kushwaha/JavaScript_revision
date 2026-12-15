@@ -3,6 +3,7 @@ const status = document.querySelector("#status");
 
 startBtn.addEventListener("click", () => {
     status.textContent = "Loading...";
+    startBtn.disabled = true;
 
 
     simulateTask()
@@ -13,18 +14,18 @@ startBtn.addEventListener("click", () => {
         .catch((error) => {
             status.textContent = `Error: ${error}`;
         })
-        .finally(()=>{
-             startBtn.disabled = false;
+        .finally(() => {
+            startBtn.disabled = false;
         });
-   
+
 });
 
 
 async function simulateTask() {
 
+
     return new Promise((resolve, reject) => {
         const success = true;
-        startBtn.disabled = true;
 
         setTimeout(() => {
             if (success) {
@@ -34,7 +35,7 @@ async function simulateTask() {
             }
         }, 2000);
     });
-   
+
 }
 
 
