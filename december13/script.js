@@ -22,3 +22,11 @@ async function simulateTask() {
 }
 
 
+simulateTask()
+    .then((result)=>{
+        console.log(result);
+    })
+    .catch((error)=>{
+     console.log("Error", error);
+    });
+
