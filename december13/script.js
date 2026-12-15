@@ -3,17 +3,27 @@ const status = document.querySelector("#status");
 
 startBtn.addEventListener("click", () => {
     status.textContent = "Loading...";
+
+
+    simulateTask()
+        .then((result) => {
+            status.textContent = result;
+        })
+        .catch((error) => {
+            status.textContent = `Error: ${error}`;
+        });
+
 });
 
 
 async function simulateTask() {
 
-   return new Promise((resolve, reject) => {
+    return new Promise((resolve, reject) => {
         const success = true;
 
         setTimeout(() => {
             if (success) {
-              resolve("Task completed successfully");
+                resolve("Task completed successfully");
             } else {
                 reject("Task failed");
             }
@@ -21,12 +31,4 @@ async function simulateTask() {
     });
 }
 
-
-simulateTask()
-    .then((result)=>{
-        console.log(result);
-    })
-    .catch((error)=>{
-     console.log("Error", error);
-    });
 
