@@ -9,9 +9,7 @@ const url = "https://rickandmortyapi.com/api/character";
 
 fetch(url)
     .then((response) => {
-        if(response.ok === false){
-            throw new Error("Something went wrong");
-        }
+        if(!response.ok) throw new Error(`HTTP Error : ${response.status}`);
         console.log(response);
         return response.json();
     })
