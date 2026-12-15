@@ -27,7 +27,7 @@ function fetchCharacters(url) {
             return response.json();
         })
         .then((result) => {
-            console.log(result);
+            // console.log(result);
             if (result.results.length === 0) {
                 status.textContent = "No characters found";
             } else {
@@ -47,6 +47,6 @@ function fetchCharacters(url) {
 }
 
 searchBtn.addEventListener("click", (event) => {
-   const searchUrl =  search();
-   fetchCharacters(searchUrl);
+    const searchUrl = search();
+    fetchCharacters(searchUrl);
 });
