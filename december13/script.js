@@ -8,18 +8,17 @@ startBtn.addEventListener("click", () => {
 
 async function simulateTask() {
 
-    const fetchUserData = new Promise((resolve, reject) => {
+   return new Promise((resolve, reject) => {
         const success = true;
 
         setTimeout(() => {
             if (success) {
-                resolve();
+              resolve("Task completed successfully");
             } else {
-                reject();
+                reject("Task failed");
             }
         }, 2000);
     });
-
 }
 
 
