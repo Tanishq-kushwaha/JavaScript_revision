@@ -7,6 +7,7 @@ const userList = document.querySelector("#userList");
 
 const url = "https://rickandmortyapi.com/api/character";
 
+status.textContent = "Loding...."
 
 fetch(url)
     .then((response) => {
@@ -16,7 +17,6 @@ fetch(url)
     })
     .then((result) => {
         console.log(result);
-        status.textContent = "Loding...."
 
         for(let i = 0; i< result.results.length; i++ ){
             let name = result.results[i].name;
@@ -26,7 +26,8 @@ fetch(url)
         }
     })
     .catch((error) => {
-        console.log("Error", error.message);
+        // console.log("Error", error.message);
+        status.textContent = `Error : ${error.message}`;
     });
 
 
