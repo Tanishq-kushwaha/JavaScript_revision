@@ -10,6 +10,4 @@ export function goodbye(){
 }
 
 
-export default function(){
-
-}
+const secret = "this is confidential";
