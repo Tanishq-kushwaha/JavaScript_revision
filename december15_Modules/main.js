@@ -4,18 +4,18 @@ import { renderTasks } from "./modules/ui.js";
 
 const inputTask = document.querySelector("#taskInput");
 const inputBtn = document.querySelector("#addBtn");
-const taskItem = document.querySelector("#tasks");
+
 
 
 let tasks = loadTasks();
 renderTasks(tasks);
-
+// input button listener
 inputBtn.addEventListener("click", () => {
     let task = inputTask.value;
     let valid = validateTask(task);
     if (valid === true) {
+        task =  task.trim();
         tasks.push(task);
-      task =  task.trim();
          saveTasks(tasks);
         renderTasks(tasks);
         inputTask.value = "";
