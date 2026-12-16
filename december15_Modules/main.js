@@ -9,3 +9,15 @@ const taskItem = document.querySelector("#tasks");
 
 let tasks = loadTasks();
 renderTasks(tasks);
+
+inputBtn.addEventListener("click", () => {
+    let task = inputTask.value;
+    let valid = validateTask(task);
+    if (valid === true) {
+        tasks.push(task);
+      task =  task.trim();
+         saveTasks(tasks);
+        renderTasks(tasks);
+        inputTask.value = "";
+    }
+})
