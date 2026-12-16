@@ -5,6 +5,9 @@ export function greet(){
 }
 
 
-export function goodby(){
+export function goodbye(){
     return "Goodbye";
+}
+export default function(){
+
 }

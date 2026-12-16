@@ -1,4 +1,4 @@
-import { greet , goodby } from "./greeting.js";
+import { greet , goodbye } from "./greeting.js";
 
 
 console.log(greet());
