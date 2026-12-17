@@ -83,9 +83,33 @@
 // console.log(application.isValid());
 
 
-class application{
+class Application{
     constructor(company, role){
-          this.company = company;
-          this.role =  role;
+          this.company = company.trim();
+          this.role =  role.trim();
+    }
+    isValid(){
+        if(this.company === "" || this.role === "" ){
+            return false;
+        }else{
+            return true;
+        }
     }
 }
+
+
+const app1 = new Application("Google", "Frontend Developer");
+const app2 = new Application("", "Frontend Developer");
+const app3 = new Application("Microsoft", "   ");
+
+console.log(app1.isValid()); // true
+console.log(app2.isValid()); // false
+console.log(app3.isValid()); // false
+
+const app4 = new Application(null, "Frontend Developer");
+const app5 = new Application(123, "Developer");
+const app6 = new Application("Google", "   ");
+
+console.log(app4.isValid()); // false
+console.log(app5.isValid()); // false
+console.log(app6.isValid()); // false
