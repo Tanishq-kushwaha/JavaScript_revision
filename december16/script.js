@@ -89,8 +89,7 @@ class Application {
         this.role = role;
     }
     isValid() {
-        if (this.company.trim() === "" || this.role.trim() === "" || this.company === null || this.role === null || typeof this.company != "string" || typeof this.role != "string"
-        ) {
+        if (typeof this.company !== "string" || typeof this.role !== "string" || this.company.trim() === "" || this.role.trim() === "" || this.company === null || this.role === null) {
             return false;
         } else {
             return true;
@@ -114,3 +113,10 @@ const app6 = new Application("Google", "   ");
 console.log(app4.isValid()); // false
 console.log(app5.isValid()); // false
 console.log(app6.isValid()); // false
+
+
+const app7 = new Application(undefined, "Developer");
+const app8 = new Application(true, "Developer");
+
+console.log(app7.isValid()); // false
+console.log(app8.isValid()); // false
