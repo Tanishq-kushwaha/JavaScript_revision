@@ -89,10 +89,7 @@ class Application {
         this.role = role;
     }
     isValid() {
-        this.company = this.company.trim();
-        this.role = this.role.trim();
-
-        if (this.company === "" || this.role === "" || this.company === null || this.role === null || typeof this.company != "number" || typeof this.role === "number" || this.company.a
+        if (this.company.trim() === "" || this.role.trim() === "" || this.company === null || this.role === null || typeof this.company != "string" || typeof this.role != "string"
         ) {
             return false;
         } else {
