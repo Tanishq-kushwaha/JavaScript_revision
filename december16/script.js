@@ -83,15 +83,19 @@
 // console.log(application.isValid());
 
 
-class Application{
-    constructor(company, role){
-          this.company = company.trim();
-          this.role =  role.trim();
+class Application {
+    constructor(company, role) {
+        this.company = company;
+        this.role = role;
     }
-    isValid(){
-        if(this.company === "" || this.role === "" ){
+    isValid() {
+        this.company = this.company.trim();
+        this.role = this.role.trim();
+
+        if (this.company === "" || this.role === "" || this.company === null || this.role === null || typeof this.company != "number" || typeof this.role === "number" || this.company.a
+        ) {
             return false;
-        }else{
+        } else {
             return true;
         }
     }
