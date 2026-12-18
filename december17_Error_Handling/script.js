@@ -1,7 +1,7 @@
 try {
     console.log("Program started");
 
-    let result = JSON.parse("hello");
+    let result = JSON.parse('{"name":"Tanishq"}');
 
     console.log(result);
 } catch (error) {
