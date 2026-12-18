@@ -1,13 +1,48 @@
-try {
-    console.log("Program started");
+// try {
+//     console.log("Program started");
 
-    let result = JSON.parse('{"name":"Tanishq"}');
+//     let result = JSON.parse('{"name":"Tanishq"}');
 
-    console.log(result);
-} catch (error) {
-    console.log("Something went wrong");
-    console.log(error.message);
-}finally{ 
-    console.log("Operation finished");
+//     console.log(result);
+// } catch (error) {
+//     console.log("Something went wrong");
+//     console.log(error.message);
+// }finally{ 
+//     console.log("Operation finished");
+// }
+// console.log("Program continues");
+
+
+
+
+
+
+// function validateAge(age) {
+//     if (age < 18) {
+//         throw new Error("Age must be 18 or above");
+//     }
+
+//     return "Access granted";
+// }
+
+// try {
+//     // console.log(validateAge(16));
+//     console.log(validateAge(21));
+// } catch (error) {
+//     console.log(error.message);
+// }
+
+
+// Debugging with Breakpoints
+
+function calculateDiscount(price, discount) {
+    let discountAmount = price * discount / 100;
+    let finalPrice = price - discountAmount;
+
+    console.log("Discount:", discountAmount);
+    console.log("Final Price:", finalPrice);
+
+    return finalPrice;
 }
-console.log("Program continues");
+
+calculateDiscount(1000, 20);
