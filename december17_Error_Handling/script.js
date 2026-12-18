@@ -99,10 +99,42 @@
 
 // Bug 2/5
 
-function validateUsername(username) {
-    const name = username.trim();
+// function validateUsername(username) {
+//     const name = username.trim();
 
-    console.log(name);
+//     console.log(name);
+// }
+
+// validateUsername(null);
+
+
+
+
+// function validateUsername(username) {
+//     if(username !== null && typeof username === "string"){
+//     const name = username.trim();
+
+//     console.log(name);
+//     }else{
+//         return "invalid input";
+//     }
+// }
+
+// validateUsername(null);
+
+
+
+
+
+// Bug 3/5 — Logic Error
+
+
+function checkAccess(age) {
+    if (age = 18) {
+        console.log("Access granted");
+    } else {
+        console.log("Access denied");
+    }
 }
 
-validateUsername(null);
+checkAccess(16);
