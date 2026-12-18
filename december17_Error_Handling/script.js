@@ -35,14 +35,35 @@
 
 // Debugging with Breakpoints
 
-function calculateDiscount(price, discount) {
-    let discountAmount = price * discount / 100;
-    let finalPrice = price - discountAmount;
+// function calculateDiscount(price, discount) {
+//     let discountAmount = price * discount / 100;
+//     let finalPrice = price - discountAmount;
 
-    console.log("Discount:", discountAmount);
-    console.log("Final Price:", finalPrice);
+//     console.log("Discount:", discountAmount);
+//     console.log("Final Price:", finalPrice);
 
-    return finalPrice;
-}
+//     return finalPrice;
+// }
 
-calculateDiscount(1000, 20);
+// calculateDiscount(1000, 20);
+
+
+
+
+// Call Stack
+
+// function startCalculation() {
+//     calculateDiscount(1000, 20);
+// }
+
+// function calculateDiscount(price, discount) {
+//     let discountAmount = price * discount / 100;
+//     let finalPrice = price - discountAmount;
+
+//     console.log(finalPrice);
+// }
+
+// startCalculation();
+
+
+// Network tab
