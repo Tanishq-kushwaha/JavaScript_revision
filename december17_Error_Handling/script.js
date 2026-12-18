@@ -154,3 +154,41 @@
 
 
 // Bug 4/5
+
+// const button = document.querySelector("#showBtn");
+// const meassage = document.querySelector("#message");
+
+
+// button.addEventListener("click", () => {
+//     meassage.textContent = "Hello!";
+// });
+
+// Bug 5/5 — Final Challenge
+
+
+// fetch("https://rickandmortyapi.com/api/character/1")
+//     .then(response => {
+//         return response.json();
+//     })
+//     .then(data => {
+//         console.log("Success:", data);
+//     })
+//     .catch(error => {
+//         console.log("Error:", error.message);
+//     });
+
+
+
+fetch("https://rickandmortyapi.com/api/character/999999")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP Error: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        console.log("Success:", data);
+    })
+    .catch(error => {
+        console.log("Error:", error.message);
+    });
