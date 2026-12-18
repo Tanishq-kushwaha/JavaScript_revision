@@ -67,3 +67,42 @@
 
 
 // Network tab
+
+
+// fetch("https://rickandmortyapi.com/api/character/1")
+//     .then(response => {
+//         console.log(response.status);
+//         return response.json();
+//     })
+//     .then(data => console.log(data))
+//     .catch(error => console.log(error));
+
+
+
+
+// Intentional Bug Challenge (Bug 1/5)
+
+
+// function calculateTotal() {
+//     const price = 500;
+//     const discountAmount = 50;
+
+//     const finalPrice = price - discountAmout; 
+
+//     console.log(finalPrice);
+// }
+
+// calculateTotal();
+
+
+
+
+// Bug 2/5
+
+function validateUsername(username) {
+    const name = username.trim();
+
+    console.log(name);
+}
+
+validateUsername(null);
