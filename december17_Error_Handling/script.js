@@ -129,12 +129,28 @@
 // Bug 3/5 — Logic Error
 
 
-function checkAccess(age) {
-    if (age = 18) {
-        console.log("Access granted");
-    } else {
-        console.log("Access denied");
-    }
-}
+// function checkAccess(age) {
+//     if (age = 18) {
+//         console.log("Access granted");
+//     } else {
+//         console.log("Access denied");
+//     }
+// }
 
-checkAccess(16);
+// checkAccess(16);
+
+
+
+// function checkAccess(age) {
+//     if (age >= 18) {
+//         console.log("Access granted");
+//     } else {
+//         console.log("Access denied");
+//     }
+// }
+
+// checkAccess(16);
+
+
+
+// Bug 4/5
