@@ -8,5 +8,6 @@ try {
     console.log("Something went wrong");
     console.log(error.message);
 }finally{ 
-    console.log("Program continues");
+    console.log("Operation finished");
 }
+console.log("Program continues");
