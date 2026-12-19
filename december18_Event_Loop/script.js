@@ -12,10 +12,14 @@
 
 // Snippet 2/10
 
-console.log("A");
+// console.log("A");
 
-setTimeout(() => {
-    console.log("B");
-}, 0);
+// setTimeout(() => {
+//     console.log("B");
+// }, 0);
 
-console.log("C");
+// console.log("C");
+
+
+// Snippet 3/10
+
