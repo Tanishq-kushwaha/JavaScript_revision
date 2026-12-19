@@ -74,3 +74,65 @@
 // console.log("End");
 
 // Snippet 6/10 — Mixed execution
+
+// console.log("1");
+
+// setTimeout(() => {
+//     console.log("2");
+
+//     Promise.resolve().then(() => {
+//         console.log("3");
+//     });
+
+//     console.log("4");
+// }, 0);
+
+// Promise.resolve().then(() => {
+//     console.log("5");
+
+//     setTimeout(() => {
+//         console.log("6");
+//     }, 0);
+// });
+
+// console.log("7");
+
+
+
+
+// Snippet 7/10 — Function + Promise
+
+
+// function first() {
+//     console.log("A");
+
+//     Promise.resolve().then(() => {
+//         console.log("B");
+//     });
+
+//     console.log("C");
+// }
+
+// console.log("Start");
+
+// first();
+
+// console.log("End");
+
+// Snippet 8/10 — Two Promises + Timer
+
+// console.log("Start");
+
+// Promise.resolve().then(() => {
+//     console.log("A");
+// });
+
+// setTimeout(() => {
+//     console.log("B");
+// }, 0);
+
+// Promise.resolve().then(() => {
+//     console.log("C");
+// });
+
+// console.log("End");
