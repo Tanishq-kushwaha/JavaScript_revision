@@ -57,3 +57,20 @@
 
 
 // Snippet 5/10 — Nested Promise
+
+
+// console.log("Start");
+
+// Promise.resolve().then(() => {
+//     console.log("A");
+
+//     Promise.resolve().then(() => {
+//         console.log("B");
+//     });
+
+//     console.log("C");
+// });
+
+// console.log("End");
+
+// Snippet 6/10 — Mixed execution
