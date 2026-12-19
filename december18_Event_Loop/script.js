@@ -36,3 +36,24 @@
 // console.log("End");
 
 // Snippet 4/10
+
+
+// console.log("A");
+
+// setTimeout(() => {
+//     console.log("B");
+
+//     Promise.resolve().then(() => {
+//         console.log("C");
+//     });
+// }, 0);
+
+// Promise.resolve().then(() => {
+//     console.log("D");
+// });
+
+// console.log("E");
+
+
+
+// Snippet 5/10 — Nested Promise
