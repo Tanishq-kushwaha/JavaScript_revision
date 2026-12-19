@@ -136,3 +136,24 @@
 // });
 
 // console.log("End");
+
+
+// Snippet 9/10 — Timer ke andar Timer
+
+// console.log("A");
+
+// setTimeout(() => {
+//     console.log("B");
+
+//     setTimeout(() => {
+//         console.log("C");
+//     }, 0);
+
+//     Promise.resolve().then(() => {
+//         console.log("D");
+//     });
+
+//     console.log("E");
+// }, 0);
+
+// console.log("F");
