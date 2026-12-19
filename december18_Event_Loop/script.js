@@ -157,3 +157,24 @@
 // }, 0);
 
 // console.log("F");
+
+
+// Snippet 10/10 — Final Challenge
+
+// console.log("Start");
+
+// async function test() {
+//     console.log("A");
+
+//     await Promise.resolve();
+
+//     console.log("B");
+// }
+
+// test();
+
+// Promise.resolve().then(() => {
+//     console.log("C");
+// });
+
+// console.log("End");
