@@ -23,14 +23,16 @@
 
 // Snippet 3/10
 
-console.log("Start");
+// console.log("Start");
 
-setTimeout(() => {
-    console.log("Timer");
-}, 0);
+// setTimeout(() => {
+//     console.log("Timer");
+// }, 0);
 
-Promise.resolve().then(() => {
-    console.log("Promise");
-});
+// Promise.resolve().then(() => {
+//     console.log("Promise");
+// });
 
-console.log("End");
+// console.log("End");
+
+// Snippet 4/10
