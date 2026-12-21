@@ -134,12 +134,21 @@ function saveProfiles() {
 }
 
 // rendering profiles from local storage 
-function loadProfiles(){
+function loadProfiles() {
     let data = localStorage.getItem("profiles");
-    if(data === null){
+    if (data === null) {
         return [];
-    }else{
-       return JSON.parse(data);
+    } else {
+        try {
+            data = JSON.parse(data);
+            if (Array.isArray(data)) {
+                 return data;
+            } else {
+                return [];
+            }
+        } catch (e) {
+            return [];
+        }
     }
 }
 
