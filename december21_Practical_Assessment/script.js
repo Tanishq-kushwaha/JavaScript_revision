@@ -75,9 +75,19 @@ function renderProfile(profile) {
             name: profile.name,
             public_repos: profile.public_repos
         }
-        console.log(savedProfile);
-        profiles.push(savedProfile);
-        console.log(profiles);
+        // console.log(savedProfile);
+        const alreadyExists = profiles.some(
+            (item) => item.login.toLowerCase() === savedProfile.login.toLowerCase()
+        );
+
+
+        if (alreadyExists) {
+            console.log("Already saved");
+        } else {
+            profiles.push(savedProfile);
+            console.log(profiles);
+        }
+
     })
 
 }
