@@ -8,6 +8,7 @@ const savedProfiles = document.querySelector("#savedProfiles");
 searchForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const normalizedUsername = validateUsername(username.value);
+    profileContainer.replaceChildren();
     if (normalizedUsername === null) {
         result.textContent = "Please enter a GitHub username";
         return;
