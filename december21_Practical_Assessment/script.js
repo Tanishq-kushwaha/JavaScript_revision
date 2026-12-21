@@ -7,18 +7,22 @@ const savedProfiles = document.querySelector("#savedProfiles");
 
 searchForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    const message = valid(username.value);
+    const message = validateUsername(username.value);
     if (message) {
         result.textContent = message;
+        return ;
     } else {
         result.textContent = "";
     }
 });
 
 
-function valid(value) {
+function validateUsername(value) {
     value = value.trim();
-    if (value === "") {
-        return "Please enter a GitHub username"
-    };
+    value = value.toLowerCase();
+    if (value === "" ) {
+        return null;
+    }else{
+          return value;
+    }
 }
