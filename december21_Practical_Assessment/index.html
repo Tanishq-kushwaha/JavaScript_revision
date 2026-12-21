@@ -1,13 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day_21_Practical_Assessment/</title>
+    <title>GitHub Profile Saver</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+    <!-- main content -->
+    <h1>GitHub Profile Saver</h1>
+    <form id="searchForm">
+            <label for="username">GitHub Username</label>
+            <input type="text" id="username">
+        <button id="search" type="submit">Search</button>
+    </form>
+
+
+
+    <!-- Profile Details -->
+    <section>
+        <h2>Profile Details</h2>
+        <p id="result"></p>
+        <div id="profileContainer">
+
+        </div>
+    </section>
+
+
+    <!-- Saved Profiles -->
+    <section>
+        <h2>Saved Profiles</h2>
+        <div id="savedProfiles">
+
+        </div>
+    </section>
     <script src="script.js"></script>
 </body>
+
 </html>
