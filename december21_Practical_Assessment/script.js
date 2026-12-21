@@ -36,7 +36,7 @@ function renderProfile(profile) {
     let fullName = document.createElement("h3");
     let repo = document.createElement("h3");
     let link = document.createElement("a");
-
+    let btn = document.createElement("button");
 
     //image
     image.setAttribute("src", profile.avatar_url);
@@ -47,7 +47,7 @@ function renderProfile(profile) {
     link.setAttribute("rel", "noopener noreferrer");
 
 
-
+    btn.textContent = "Save Profile";
     name.textContent = profile.login;
 
     if (profile.name === null) {
@@ -64,6 +64,11 @@ function renderProfile(profile) {
     profileContainer.append(name);
     profileContainer.append(fullName);
     profileContainer.append(`Public Repositories:`, repo);
+    profileContainer.append(btn);
+
+    btn.addEventListener("click", () => {
+     console.log(profile.login);
+    })
 
 }
 
