@@ -7,22 +7,42 @@ const savedProfiles = document.querySelector("#savedProfiles");
 
 searchForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    const message = validateUsername(username.value);
-    if (message) {
-        result.textContent = message;
-        return ;
+    const normalizedUsername = validateUsername(username.value);
+    if (normalizedUsername === null) {
+        result.textContent = "Please enter a GitHub username";
+        return;
     } else {
         result.textContent = "";
+        // console.log(normalizedUsername);
+        console.log(fetchProfile(normalizedUsername));
+
     }
 });
+
+
+async function fetchProfile(normalizedUsername) {
+    const url = `${"https://api.github.com/users/"}${normalizedUsername}`;
+    try {
+        const response = await fetch(url);
+        if (!response.ok) {
+            throw new Error(`Response status: ${response.status}`);
+        }
+        const result = await response.json();
+        return result;
+    } catch (error) {
+        console.error(error.message);
+    }
+}
 
 
 function validateUsername(value) {
     value = value.trim();
     value = value.toLowerCase();
-    if (value === "" ) {
+    if (value === "") {
         return null;
-    }else{
-          return value;
+    } else {
+        return value;
     }
 }
+
+
