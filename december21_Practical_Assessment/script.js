@@ -133,7 +133,12 @@ function saveProfiles() {
 
 // rendering profiles from local storage 
 function saveProfilesReRendering(){
-     
+    let data = localStorage.getItem("profiles");
+    if(data === null){
+        return [];
+    }else{
+       return JSON.parse(data);
+    }
 }
 
 
@@ -153,7 +158,7 @@ async function fetchProfile(normalizedUsername) {
     }
 }
 
-// VAlidation
+// Validation
 function validateUsername(value) {
     value = value.trim();
     value = value.toLowerCase();
