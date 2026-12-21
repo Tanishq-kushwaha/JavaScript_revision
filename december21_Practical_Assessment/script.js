@@ -14,15 +14,27 @@ searchForm.addEventListener("submit", async (event) => {
     } else {
         result.textContent = "";
         // console.log(normalizedUsername);
-         let availableData = await fetchProfile(normalizedUsername);
-         if(availableData === null){
-           result.textContent = "Profile not found or network error";
-           return;
-         }else{
-         console.log(availableData);
-         }
+        let availableData = await fetchProfile(normalizedUsername);
+        if (availableData === null) {
+            result.textContent = "Profile not found or network error";
+            return;
+        } else {
+            console.log(availableData);
+            renderProfile(availableData);
+        }
     }
 });
+
+function renderProfile(profile) {
+    profileContainer.replaceChildren();
+
+    let image = document.createElement("img");
+    image.setAttribute("src", profile.avatar_url); 
+    image.setAttribute("alt", `${profile.name || "User"}'s avatar`);
+
+    profileContainer.append(image);
+}
+
 
 
 async function fetchProfile(normalizedUsername) {
