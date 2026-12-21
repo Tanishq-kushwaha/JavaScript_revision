@@ -104,6 +104,13 @@ function renderSavedProfiles() {
         const img = document.createElement("img");
         const removeBtn = document.createElement("button");
 
+        removeBtn.addEventListener("click", () => {
+            profiles = profiles.filter(
+                (item) => item.login.toLowerCase() !== profile.login.toLowerCase()
+            );
+            renderSavedProfiles();
+        })
+
         title.textContent = `${index + 1}. ${profile.login}`;
         img.setAttribute("src", profile.avatar_url);
         img.setAttribute("alt", profile.login);
