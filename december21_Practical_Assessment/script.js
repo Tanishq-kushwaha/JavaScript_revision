@@ -82,18 +82,35 @@ function renderProfile(profile) {
 
 
         if (alreadyExists) {
-            console.log("Already saved");
+            alert("Already saved");
         } else {
             profiles.push(savedProfile);
             console.log(profiles);
+            renderSavedProfiles(profiles);
         }
 
     })
 
 }
 
+// save profile array
 let profiles = [];
 
+function renderSavedProfiles() {
+    savedProfiles.replaceChildren();
+    profiles.forEach((profile, index) => {
+        const card = document.createElement("div");
+        const title = document.createElement("h4");
+        const img = document.createElement("img");
+
+        title.textContent = `${index + 1}. ${profile.login}`;
+        img.setAttribute("src", profile.avatar_url);
+        img.setAttribute("alt", profile.login);
+
+        card.append(img, title);
+        savedProfiles.append(card);
+    });
+}
 
 async function fetchProfile(normalizedUsername) {
     const url = `${"https://api.github.com/users/"}${normalizedUsername}`;
