@@ -9,14 +9,18 @@ searchForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const normalizedUsername = validateUsername(username.value);
     if (normalizedUsername === null) {
-        result.textContent = error.message;
+        result.textContent = "Please enter a GitHub username";
         return;
     } else {
         result.textContent = "";
         // console.log(normalizedUsername);
          let availableData = await fetchProfile(normalizedUsername);
+         if(availableData === null){
+           result.textContent = "Profile not found or network error";
+           return;
+         }else{
          console.log(availableData);
-       
+         }
     }
 });
 
