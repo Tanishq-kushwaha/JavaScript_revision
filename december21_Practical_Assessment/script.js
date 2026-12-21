@@ -5,17 +5,18 @@ const profileContainer = document.querySelector("#profileContainer");
 const savedProfiles = document.querySelector("#savedProfiles");
 
 
-searchForm.addEventListener("submit", (event) => {
+searchForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const normalizedUsername = validateUsername(username.value);
     if (normalizedUsername === null) {
-        result.textContent = "Please enter a GitHub username";
+        result.textContent = error.message;
         return;
     } else {
         result.textContent = "";
         // console.log(normalizedUsername);
-        console.log(fetchProfile(normalizedUsername));
-
+         let availableData = await fetchProfile(normalizedUsername);
+         console.log(availableData);
+       
     }
 });
 
@@ -31,6 +32,7 @@ async function fetchProfile(normalizedUsername) {
         return result;
     } catch (error) {
         console.error(error.message);
+        return null;
     }
 }
 
