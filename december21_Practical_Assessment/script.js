@@ -67,11 +67,22 @@ function renderProfile(profile) {
     profileContainer.append(btn);
 
     btn.addEventListener("click", () => {
-     console.log(profile.login);
+        // console.log(profile.login);
+        const savedProfile = {
+            login: profile.login,
+            avatar_url: profile.avatar_url,
+            html_url: profile.html_url,
+            name: profile.name,
+            public_repos: profile.public_repos
+        }
+        console.log(savedProfile);
+        profiles.push(savedProfile);
+        console.log(profiles);
     })
 
 }
 
+let profiles = [];
 
 
 async function fetchProfile(normalizedUsername) {
