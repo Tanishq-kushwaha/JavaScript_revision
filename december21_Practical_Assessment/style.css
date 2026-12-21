@@ -1,0 +1,227 @@
+
+/* =========================
+   1. Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0d1117, #161b22, #101827);
+    color: #e6edf3;
+}
+
+/* =========================
+   2. Main Heading
+========================= */
+
+h1 {
+    text-align: center;
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 35px;
+    color: #58a6ff;
+    letter-spacing: -1px;
+}
+
+/* =========================
+   3. Search Form
+========================= */
+
+#searchForm {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    background: #1c2634;
+    border: 1px solid #303d4f;
+    border-radius: 14px;
+}
+
+#searchForm label {
+    width: 100%;
+    font-size: 14px;
+    color: #aab8c5;
+}
+
+#username {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #3d4b5e;
+    border-radius: 8px;
+    outline: none;
+    background: #0d1117;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+#username:focus {
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 3px #58a6ff25;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #238636;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #2ea043;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   4. Sections
+========================= */
+
+section {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    background: #1c2634;
+    border: 1px solid #303d4f;
+    border-radius: 14px;
+}
+
+section h2 {
+    margin-bottom: 22px;
+    font-size: 21px;
+    color: #58a6ff;
+}
+
+#result {
+    margin-bottom: 15px;
+    color: #f0c674;
+    font-size: 14px;
+}
+
+/* =========================
+   5. Profile Details
+========================= */
+
+#profileContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    text-align: center;
+}
+
+#profileContainer img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #58a6ff;
+}
+
+#profileContainer h3 {
+    font-size: 16px;
+    color: #e6edf3;
+}
+
+#profileContainer a {
+    color: #58a6ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#profileContainer a:hover {
+    text-decoration: underline;
+}
+
+#profileContainer button {
+    margin-top: 8px;
+}
+
+/* =========================
+   6. Saved Profiles
+========================= */
+
+#savedProfiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+#savedProfiles > div {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    text-align: center;
+    background: #0d1117;
+    border: 1px solid #303d4f;
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+#savedProfiles > div:hover {
+    border-color: #58a6ff;
+    transform: translateY(-3px);
+}
+
+#savedProfiles img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #58a6ff;
+}
+
+#savedProfiles h4 {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+#savedProfiles button {
+    width: 100%;
+    background: #da3633;
+}
+
+#savedProfiles button:hover {
+    background: #f85149;
+}
+
+/* =========================
+   7. Responsive Design
+========================= */
+
+@media (max-width: 500px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    #searchForm {
+        padding: 18px;
+    }
+
+    #searchForm button {
+        width: 100%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    #savedProfiles {
+        grid-template-columns: 1fr;
+    }
+}
