@@ -95,7 +95,9 @@ function renderProfile(profile) {
 }
 
 // save profile array
-let profiles = [];
+// let profiles = [];
+let profiles = loadProfiles();
+renderSavedProfiles();
 
 
 // rendering 
@@ -132,7 +134,7 @@ function saveProfiles() {
 }
 
 // rendering profiles from local storage 
-function saveProfilesReRendering(){
+function loadProfiles(){
     let data = localStorage.getItem("profiles");
     if(data === null){
         return [];
