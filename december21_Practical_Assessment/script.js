@@ -102,12 +102,14 @@ function renderSavedProfiles() {
         const card = document.createElement("div");
         const title = document.createElement("h4");
         const img = document.createElement("img");
+        const removeBtn = document.createElement("button");
 
         title.textContent = `${index + 1}. ${profile.login}`;
         img.setAttribute("src", profile.avatar_url);
         img.setAttribute("alt", profile.login);
+        removeBtn.textContent = "Remove"
 
-        card.append(img, title);
+        card.append(img, title, removeBtn);
         savedProfiles.append(card);
     });
 }
