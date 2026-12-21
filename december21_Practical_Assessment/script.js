@@ -85,6 +85,7 @@ function renderProfile(profile) {
             alert("Already saved");
         } else {
             profiles.push(savedProfile);
+            saveProfiles();
             console.log(profiles);
             renderSavedProfiles(profiles);
         }
@@ -108,6 +109,7 @@ function renderSavedProfiles() {
             profiles = profiles.filter(
                 (item) => item.login.toLowerCase() !== profile.login.toLowerCase()
             );
+            saveProfiles();
             renderSavedProfiles();
         })
 
@@ -120,6 +122,12 @@ function renderSavedProfiles() {
         savedProfiles.append(card);
     });
 }
+
+ function saveProfiles() {
+localStorage.setItem("profiles", JSON.stringify(profiles));
+}
+
+
 
 async function fetchProfile(normalizedUsername) {
     const url = `${"https://api.github.com/users/"}${normalizedUsername}`;
