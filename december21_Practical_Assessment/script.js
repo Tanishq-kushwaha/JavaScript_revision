@@ -14,12 +14,14 @@ searchForm.addEventListener("submit", async (event) => {
     } else {
         result.textContent = "";
         // console.log(normalizedUsername);
+        result.textContent = "Loading profile...";
         let availableData = await fetchProfile(normalizedUsername);
         if (availableData === null) {
             result.textContent = "Profile not found or network error";
             return;
         } else {
-            console.log(availableData);
+            // console.log(availableData);
+            result.textContent = "";
             renderProfile(availableData);
         }
     }
@@ -32,25 +34,35 @@ function renderProfile(profile) {
     let name = document.createElement("h3");
     let fullName = document.createElement("h3");
     let repo = document.createElement("h3");
+    let link = document.createElement("a");
 
+
+    //image
     image.setAttribute("src", profile.avatar_url);
     image.setAttribute("alt", `${profile.name || "User"}'s avatar`);
+    //link
+    link.setAttribute("href", profile.html_url);
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener noreferrer");
+    
 
 
     name.textContent = profile.login;
 
-    if (fullName === null) {
+    if (profile.name === null) {
         fullName.textContent = "Not provided";
     } else {
         fullName.textContent = profile.name;
     }
     
+    link.textContent = "View GitHub Profile";
     repo.textContent = profile.public_repos;
     // adding
+    profileContainer.append(link);
     profileContainer.append(image);
     profileContainer.append(name);
     profileContainer.append(fullName);
-    profileContainer.append(repo);
+    profileContainer.append(`Public Repositories:`,repo);
 
 }
 
