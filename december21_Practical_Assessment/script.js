@@ -45,7 +45,7 @@ function renderProfile(profile) {
     link.setAttribute("href", profile.html_url);
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noopener noreferrer");
-    
+
 
 
     name.textContent = profile.login;
@@ -55,7 +55,7 @@ function renderProfile(profile) {
     } else {
         fullName.textContent = profile.name;
     }
-    
+
     link.textContent = "View GitHub Profile";
     repo.textContent = profile.public_repos;
     // adding
@@ -63,7 +63,7 @@ function renderProfile(profile) {
     profileContainer.append(image);
     profileContainer.append(name);
     profileContainer.append(fullName);
-    profileContainer.append(`Public Repositories:`,repo);
+    profileContainer.append(`Public Repositories:`, repo);
 
 }
 
