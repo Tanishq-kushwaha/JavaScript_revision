@@ -27,12 +27,31 @@ searchForm.addEventListener("submit", async (event) => {
 
 function renderProfile(profile) {
     profileContainer.replaceChildren();
-
+    // creating
     let image = document.createElement("img");
-    image.setAttribute("src", profile.avatar_url); 
+    let name = document.createElement("h3");
+    let fullName = document.createElement("h3");
+    let repo = document.createElement("h3");
+
+    image.setAttribute("src", profile.avatar_url);
     image.setAttribute("alt", `${profile.name || "User"}'s avatar`);
 
+
+    name.textContent = profile.login;
+
+    if (fullName === null) {
+        fullName.textContent = "Not provided";
+    } else {
+        fullName.textContent = profile.name;
+    }
+    
+    repo.textContent = profile.public_repos;
+    // adding
     profileContainer.append(image);
+    profileContainer.append(name);
+    profileContainer.append(fullName);
+    profileContainer.append(repo);
+
 }
 
 
