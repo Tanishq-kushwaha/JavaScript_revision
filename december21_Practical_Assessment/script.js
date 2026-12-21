@@ -97,6 +97,8 @@ function renderProfile(profile) {
 // save profile array
 let profiles = [];
 
+
+// rendering 
 function renderSavedProfiles() {
     savedProfiles.replaceChildren();
     profiles.forEach((profile, index) => {
@@ -123,12 +125,19 @@ function renderSavedProfiles() {
     });
 }
 
- function saveProfiles() {
-localStorage.setItem("profiles", JSON.stringify(profiles));
+
+// saving profiles in local storage
+function saveProfiles() {
+    localStorage.setItem("profiles", JSON.stringify(profiles));
+}
+
+// rendering profiles from local storage 
+function saveProfilesReRendering(){
+     
 }
 
 
-
+// API  
 async function fetchProfile(normalizedUsername) {
     const url = `${"https://api.github.com/users/"}${normalizedUsername}`;
     try {
@@ -144,7 +153,7 @@ async function fetchProfile(normalizedUsername) {
     }
 }
 
-
+// VAlidation
 function validateUsername(value) {
     value = value.trim();
     value = value.toLowerCase();
