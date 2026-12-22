@@ -17,8 +17,10 @@ export {};
 
 // Error #4 — Function arguments
 
-function greet(name: string): string {
-    return `Hello ${name}`;
-}
+// function greet(name: string): string {
+//     return `Hello ${name}`;
+// }
 
-greet(123);
+// greet("123");
+
+// Error #5 — Object property types
