@@ -7,10 +7,18 @@ export {};
 // console.log(age);
 
 
-let username: string = "Tanishq";
+// let username: string = "Tanishq";
 
-let userid: number = 123;
+// let userid: number = 123;
 
-function getAge(): number {
-    return "twenty";
+// function getAge(): number {
+//     return 20;
+// }
+
+// Error #4 — Function arguments
+
+function greet(name: string): string {
+    return `Hello ${name}`;
 }
+
+greet(123);
