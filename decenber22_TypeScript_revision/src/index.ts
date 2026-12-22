@@ -32,3 +32,8 @@ export {};
 //     name: "Tanishq",
 //     age: 20
 // };
+
+
+function printName(name:string) {
+    console.log(name);
+}
