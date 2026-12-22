@@ -7,8 +7,13 @@
 //     return 20;
 // }
 // Error #4 — Function arguments
-function greet(name) {
-    return `Hello ${name}`;
-}
-greet(123);
+// function greet(name: string): string {
+//     return `Hello ${name}`;
+// }
+// greet("123");
+// Error #5 — Object property types
+const student = {
+    name: "Tanishq",
+    age: "20"
+};
 export {};

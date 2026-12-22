@@ -24,3 +24,11 @@ export {};
 // greet("123");
 
 // Error #5 — Object property types
+
+// const student: {
+//     name: string;
+//     age: number;
+// } = {
+//     name: "Tanishq",
+//     age: 20
+// };
