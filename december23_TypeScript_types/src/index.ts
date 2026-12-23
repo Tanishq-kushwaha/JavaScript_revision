@@ -18,10 +18,31 @@ export {};
 
 // Object shape
 
-const student = {
-    name: "Tanishq",
-    age: 20,
-    isPassed: true
-};
+// const student = {
+//     name: "Tanishq",
+//     age: 20,
+//     isPassed: true
+// };
 
 
+// Function type annotations
+
+// Return type inferred
+// function calculateTotal(price: number, quantity: number) {
+//     return price * quantity;
+// }
+
+// Return type explicitly annotated
+// function calculateTotal(price: number, quantity: number): number {
+//     return price * quantity;
+// }
+
+function getGrade(marks: number) {
+    if (marks >= 80) {
+        return "A";
+    }
+
+    return "B";
+}
+
+console.log(getGrade(85));
