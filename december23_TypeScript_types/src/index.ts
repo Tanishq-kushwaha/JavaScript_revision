@@ -66,3 +66,9 @@ export {};
 // }
 
 // Function conversion 4/5
+
+// function getFullName(firstName:string , lastName:string) {
+//     return firstName + " " + lastName;
+// }
+
+// Function conversion 5/5
