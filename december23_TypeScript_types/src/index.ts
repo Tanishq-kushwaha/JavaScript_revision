@@ -57,10 +57,12 @@ export {};
 
 // Function conversion 3/5
 
-function getDiscount(price) {
-    if (price >= 1000) {
-        return price * 0.1;
-    }
+// function getDiscount(price:number) {
+//     if (price >= 1000) {
+//         return price * 0.1;
+//     }
 
-    return 0;
-}
+//     return 0;
+// }
+
+// Function conversion 4/5
