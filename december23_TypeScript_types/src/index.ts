@@ -37,12 +37,30 @@ export {};
 //     return price * quantity;
 // }
 
-function getGrade(marks: number) {
-    if (marks >= 80) {
-        return "A";
+// function getGrade(marks: number) {
+//     if (marks >= 80) {
+//         return "A";
+//     }
+
+//     return "B";
+// }
+
+// console.log(getGrade(85));
+
+
+// Function conversion 2/5
+
+// function isEligible(age:number) {
+//     return age >= 18;
+// }
+
+
+// Function conversion 3/5
+
+function getDiscount(price) {
+    if (price >= 1000) {
+        return price * 0.1;
     }
 
-    return "B";
+    return 0;
 }
-
-console.log(getGrade(85));
