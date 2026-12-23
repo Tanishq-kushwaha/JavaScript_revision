@@ -25,11 +25,30 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // function calculateTotal(price: number, quantity: number): number {
 //     return price * quantity;
 // }
-function getGrade(marks) {
-    if (marks >= 80) {
-        return "A";
-    }
-    return "B";
+// function getGrade(marks: number) {
+//     if (marks >= 80) {
+//         return "A";
+//     }
+//     return "B";
+// }
+// console.log(getGrade(85));
+// Function conversion 2/5
+// function isEligible(age:number) {
+//     return age >= 18;
+// }
+// Function conversion 3/5
+// function getDiscount(price:number) {
+//     if (price >= 1000) {
+//         return price * 0.1;
+//     }
+//     return 0;
+// }
+// Function conversion 4/5
+// function getFullName(firstName:string , lastName:string) {
+//     return firstName + " " + lastName;
+// }
+// Function conversion 5/5
+function getFirstItem(items) {
+    return items[0];
 }
-console.log(getGrade(85));
 //# sourceMappingURL=index.js.map
