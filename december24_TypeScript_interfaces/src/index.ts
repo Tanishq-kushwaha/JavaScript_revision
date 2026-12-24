@@ -30,12 +30,12 @@
 
 // Optional Properties
 
-// type Company = {
-//     readonly id: number; 
-//     name: string;
-//     location: string;
-//     website?: string;
-// };
+type Company = {
+    readonly id: number;
+    name: string;
+    location: string;
+    website?: string;
+};
 
 // const company1: Company = {
 //     id: 101,
@@ -62,4 +62,21 @@
 // }
 
 
+
+
+type JobApplication = {
+    role: string;
+    company: Company;
+};
+
+
 // Practical application
+
+const application1: JobApplication = {
+    role: "Frontend Developer",
+    company : {
+        id: 303,
+        name: "google",
+        location: "Bangalore"
+    }
+}
