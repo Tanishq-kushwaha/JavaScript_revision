@@ -18,4 +18,9 @@
 //     isEnrolled: boolean;
 // }
 
-type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
+// type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
+
+
+
+// // let currentStatus : ApplicationStatus = "Interview";//valid
+// let  currentStatus : ApplicationStatus = "Pending";//eroor
