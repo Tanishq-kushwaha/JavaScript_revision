@@ -73,6 +73,6 @@ export {};
 
 // Function conversion 5/5
 
-function getFirstItem(items: string[]) {
-    return items[0];
-}
+// function getFirstItem(items: string[]) {
+//     return items[0];
+// }
