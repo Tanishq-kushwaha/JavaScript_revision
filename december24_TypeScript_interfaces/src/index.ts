@@ -12,3 +12,8 @@
 //     location: string;
 // }
 
+// type Student = {
+//     name: string;
+//     age: number;
+//     isEnrolled: boolean;
+// }
