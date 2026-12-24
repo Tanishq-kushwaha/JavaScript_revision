@@ -17,3 +17,5 @@
 //     age: number;
 //     isEnrolled: boolean;
 // }
+
+type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
