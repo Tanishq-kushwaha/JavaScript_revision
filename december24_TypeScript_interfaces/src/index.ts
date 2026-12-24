@@ -52,3 +52,14 @@
 
 // company1.id = 304;// error
 
+
+// type JobApplication = {
+//     role: string;
+// company: {
+//         name: string;
+//         location: string;
+//     }
+// }
+
+
+// Practical application
