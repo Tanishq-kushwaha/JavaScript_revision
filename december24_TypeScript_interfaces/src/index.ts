@@ -18,7 +18,7 @@
 //     isEnrolled: boolean;
 // }
 
-// type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
+type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
 
 
 
@@ -64,19 +64,59 @@ type Company = {
 
 
 
-type JobApplication = {
-    role: string;
-    company: Company;
-};
+// type JobApplication = {
+//     role: string;
+//     company: Company;
+// };
 
 
 // Practical application
 
-const application1: JobApplication = {
-    role: "Frontend Developer",
-    company : {
-        id: 303,
-        name: "google",
-        location: "Bangalore"
+// const application1: JobApplication = {
+//     role: "Frontend Developer",
+//     company : {
+//         id: 303,
+//         name: "google",
+//         location: "Bangalore"
+//     }
+// }
+
+
+type Contact = {
+    name: string,
+    email: string,
+    phone?: string
+}
+
+type JobApplication = {
+    readonly id: number,
+    role: string,
+    status: ApplicationStatus,
+    company: Company,
+    contact?: Contact,
+}
+
+const application : JobApplication = {
+    id: 345,
+    role: "dev ops",
+    status: "Applied",
+    company: {
+         id: 404,
+         name: "infosis",
+        location: "Californa",
     }
 }
+
+// const application2 : JobApplication = {
+//     id: 345,
+//     role: "dev ops",
+//     status: "pending",// yahaan error ayega 
+//     company: {
+//          id: 404,
+//          name: "infosis",
+//         location: "Californa",
+//     }
+// }
+
+
+application.id = 999;
