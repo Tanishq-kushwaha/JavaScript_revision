@@ -56,4 +56,20 @@ let status3 = {
 };
 console.log(state1.status); //valid
 // console.log(state2.reason);//error
+// Narrowing inside functions
+function describeState(state) {
+    if (state.status === "Interview") {
+        return `Interview on: ${state.interviewDate}`;
+    }
+    if (state.status === "Rejected") {
+        return `Rejected:${state.reason}`;
+    }
+    return `Applied on: ${state.appliedAt}`;
+}
+console.log(describeState(state1));
+// Applied on: 2026-12-25
+console.log(describeState(state2));
+// Interview on: 2026-12-28
+console.log(describeState(status3));
+// Rejected: Position filled
 //# sourceMappingURL=index.js.map
