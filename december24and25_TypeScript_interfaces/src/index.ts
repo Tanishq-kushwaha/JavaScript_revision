@@ -126,9 +126,28 @@ const application: JobApplication = {
 
 
 
-function calculateExperience(years: number, months: number) :number {
-       return years + months;
+function calculateExperience(years: number, months: number): number {
+    return years + months;
 }
 
 calculateExperience(2, 6);    // 8
 // calculateExperience("2", 6);  // TypeScript error
+
+
+
+// Function Type (Callback)
+
+function applyBonus(
+    salary: number,
+    bonusCalculator: (num: number) => number
+): number {
+    return bonusCalculator(salary);
+}
+
+// console.log(applyBonus(20000, amount => amount + 5000));//25000
+// console.log(applyBonus(20000, amount => amount * 1.1));//22000
+
+
+// Union Types + Literal Types
+
+type ExpectedSalary = number | "Negotiable";

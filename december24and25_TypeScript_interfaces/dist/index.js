@@ -28,4 +28,10 @@ function calculateExperience(years, months) {
 }
 calculateExperience(2, 6); // 8
 // calculateExperience("2", 6);  // TypeScript error
+// Function Type (Callback)
+function applyBonus(salary, bonusCalculator) {
+    return bonusCalculator(salary);
+}
+console.log(applyBonus(20000, amount => amount + 5000));
+console.log(applyBonus(20000, amount => amount * 1.1));
 //# sourceMappingURL=index.js.map
