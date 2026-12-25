@@ -22,6 +22,7 @@ type ApplicationStatus = "Applied" | "Interview" | "Rejected" | "Selected";
 
 
 
+
 // let currentStatus : ApplicationStatus = "Interview";//valid
 // let  currentStatus : ApplicationStatus = "Pending";//eroor
 
@@ -152,24 +153,60 @@ function applyBonus(
 
 type ExpectedSalary = number | "Negotiable";
 
-const salary1:ExpectedSalary = 45000;
-const salary2:ExpectedSalary = "Negotiable";
+const salary1: ExpectedSalary = 45000;
+const salary2: ExpectedSalary = "Negotiable";
 // const salary3:ExpectedSalary = "Flexible" ;// error
 
 
 // typeof Narrowing
 
 
-function formatSalary(salary: ExpectedSalary):string{
- if (typeof salary === "number") {
+function formatSalary(salary: ExpectedSalary): string {
+    if (typeof salary === "number") {
         return `Expected:${salary}`;
     }
 
     return "Salary is negotiable";
 }
 
-console.log(formatSalary(45000));
+// console.log(formatSalary(45000));
 // "Expected: ₹45000"
 
-console.log(formatSalary("Negotiable"));
+// console.log(formatSalary("Negotiable"));
 // "Salary is negotiable"
+
+
+// Discriminated Unions
+
+type ApplicationState =
+    | {
+        status: "Applied";
+        appliedAt: string;
+    }
+    | {
+        status: "Interview";
+        interviewDate: string;
+    }
+    | {
+        status: "Rejected";
+        reason: string;
+    };
+
+let state1: ApplicationState = {
+    status: "Applied",
+    appliedAt: "2026-12-25",
+};
+
+
+let state2: ApplicationState = {
+  status: "Interview",
+  interviewDate: "2026-12-28",
+}
+
+let status3 : ApplicationState = {
+    status: "Rejected",
+    reason: "Position filled",
+}
+
+console.log(state1.status);//valid
+// console.log(state2.reason);//error

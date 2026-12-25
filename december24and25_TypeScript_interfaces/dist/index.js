@@ -35,14 +35,25 @@ function applyBonus(salary, bonusCalculator) {
 const salary1 = 45000;
 const salary2 = "Negotiable";
 // const salary3:ExpectedSalary = "Flexible" ;// error
+// typeof Narrowing
 function formatSalary(salary) {
     if (typeof salary === "number") {
         return `Expected:${salary}`;
     }
     return "Salary is negotiable";
 }
-console.log(formatSalary(45000));
-// "Expected: ₹45000"
-console.log(formatSalary("Negotiable"));
-// "Salary is negotiable"
+let state1 = {
+    status: "Applied",
+    appliedAt: "2026-12-25",
+};
+let state2 = {
+    status: "Interview",
+    interviewDate: "2026-12-28",
+};
+let status3 = {
+    status: "Rejected",
+    reason: "Position filled",
+};
+console.log(state1.status); //valid
+// console.log(state2.reason);//error
 //# sourceMappingURL=index.js.map
