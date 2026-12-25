@@ -32,6 +32,7 @@ calculateExperience(2, 6); // 8
 function applyBonus(salary, bonusCalculator) {
     return bonusCalculator(salary);
 }
-console.log(applyBonus(20000, amount => amount + 5000));
-console.log(applyBonus(20000, amount => amount * 1.1));
+const salary1 = 45000;
+const salary2 = "Negotiable";
+// const salary3:ExpectedSalary = "Flexible" ;// error
 //# sourceMappingURL=index.js.map

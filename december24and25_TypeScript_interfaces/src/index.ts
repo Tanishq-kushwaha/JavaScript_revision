@@ -151,3 +151,7 @@ function applyBonus(
 // Union Types + Literal Types
 
 type ExpectedSalary = number | "Negotiable";
+
+const salary1:ExpectedSalary = 45000;
+const salary2:ExpectedSalary = "Negotiable";
+// const salary3:ExpectedSalary = "Flexible" ;// error
