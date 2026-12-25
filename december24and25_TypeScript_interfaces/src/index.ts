@@ -229,11 +229,32 @@ function describeState(state: ApplicationState): string {
 }
 
 
-console.log(describeState(state1));
+// console.log(describeState(state1));
 // Applied on: 2026-12-25
 
-console.log(describeState(state2));
+// console.log(describeState(state2));
 // Interview on: 2026-12-28
 
-console.log(describeState(status3));
-// Rejected: Position filled
+// console.log(describeState(status3));
+// Rejected: Position 
+
+// Independent problem-solving checkpoint
+
+function getApplicationMessage(status: ApplicationStatus): string {
+    switch (status) {
+        case "Applied":
+            return "Application submitted";
+        case "Interview":
+            return "Interview scheduled";
+        case "Rejected":
+            return "Application rejected";
+        case "Selected":
+            return "Congratulations, selected!";
+    }
+}
+
+
+console.log(getApplicationMessage("Applied"));
+console.log(getApplicationMessage("Selected"));
+
+// console.log(getApplicationMessage("Pending")); // Expected TypeScript error
