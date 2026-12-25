@@ -35,4 +35,14 @@ function applyBonus(salary, bonusCalculator) {
 const salary1 = 45000;
 const salary2 = "Negotiable";
 // const salary3:ExpectedSalary = "Flexible" ;// error
+function formatSalary(salary) {
+    if (typeof salary === "number") {
+        return `Expected:${salary}`;
+    }
+    return "Salary is negotiable";
+}
+console.log(formatSalary(45000));
+// "Expected: ₹45000"
+console.log(formatSalary("Negotiable"));
+// "Salary is negotiable"
 //# sourceMappingURL=index.js.map

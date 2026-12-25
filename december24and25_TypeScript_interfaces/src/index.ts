@@ -155,3 +155,21 @@ type ExpectedSalary = number | "Negotiable";
 const salary1:ExpectedSalary = 45000;
 const salary2:ExpectedSalary = "Negotiable";
 // const salary3:ExpectedSalary = "Flexible" ;// error
+
+
+// typeof Narrowing
+
+
+function formatSalary(salary: ExpectedSalary):string{
+ if (typeof salary === "number") {
+        return `Expected:${salary}`;
+    }
+
+    return "Salary is negotiable";
+}
+
+console.log(formatSalary(45000));
+// "Expected: ₹45000"
+
+console.log(formatSalary("Negotiable"));
+// "Salary is negotiable"
