@@ -18,7 +18,7 @@
 //     isEnrolled: boolean;
 // }
 
-type ApplicationStatus = "Applied" | "Interview" | "Rejected" |"Selected";
+type ApplicationStatus = "Applied" | "Interview" | "Rejected" | "Selected";
 
 
 
@@ -96,13 +96,13 @@ type JobApplication = {
     contact?: Contact,
 }
 
-const application : JobApplication = {
+const application: JobApplication = {
     id: 345,
     role: "dev ops",
     status: "Applied",
     company: {
-         id: 404,
-         name: "infosis",
+        id: 404,
+        name: "infosis",
         location: "Californa",
     }
 }
@@ -123,3 +123,12 @@ const application : JobApplication = {
 
 
 // Day 25 — Step 1: Function Parameters & Return Types
+
+
+
+function calculateExperience(years: number, months: number) :number {
+       return years + months;
+}
+
+calculateExperience(2, 6);    // 8
+// calculateExperience("2", 6);  // TypeScript error
