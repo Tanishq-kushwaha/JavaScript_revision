@@ -120,3 +120,6 @@ const application : JobApplication = {
 
 
 // application.id = 999;
+
+
+// Day 25 — Step 1: Function Parameters & Return Types
