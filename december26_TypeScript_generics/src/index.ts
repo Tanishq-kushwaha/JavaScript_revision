@@ -1,6 +1,6 @@
 // Step 1: identity<T>
 
-function identity<T>(value: T): T{
+function identity<T>(value: T): T {
     return value;
 }
 // console.log(identity(100));
@@ -9,3 +9,10 @@ function identity<T>(value: T): T{
 
 
 // Step 2 — Generic function vs normal function
+function getFirst<T>(items: T[]): T | undefined {
+    return items[0];
+}
+
+console.log(getFirst([10, 20, 30]));
+console.log(getFirst(["HTML", "CSS", "JS"]));
+console.log(getFirst([]));
