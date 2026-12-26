@@ -65,6 +65,14 @@ function groupBy<T extends object>(
 
 const grouped = groupBy(applications, "status");
 
-console.log(grouped);
-console.log(grouped["Applied"]);
-console.log(grouped["Interview"]);
+// console.log(grouped);
+// console.log(grouped["Applied"]);
+// console.log(grouped["Interview"]);
+
+// Step 5: Typed Storage Wrapper
+
+
+function saveData<T>(key: string, value: T): void{
+    const result = JSON.stringify(value);
+    localStorage.setItem(key, result); 
+}
