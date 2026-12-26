@@ -72,7 +72,24 @@ const grouped = groupBy(applications, "status");
 // Step 5: Typed Storage Wrapper
 
 
-function saveData<T>(key: string, value: T): void{
+function saveData<T>(key: string, value: T): void {
     const result = JSON.stringify(value);
-    localStorage.setItem(key, result); 
+    localStorage.setItem(key, result);
 }
+
+function getData<T>(key: string): T | null {
+    const result = localStorage.getItem(key);
+    if(result === null){
+        return null;
+    }else{
+      return JSON.parse(result);
+    }
+}
+
+// saveData("username", "Tanishq");
+// saveData("age", 19);
+// saveData("isStudent", true);
+
+// console.log(getData<string>("username"));
+// console.log(getData<number>("age"));
+// console.log(getData<boolean>("isStudent"));

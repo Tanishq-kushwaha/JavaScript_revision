@@ -47,7 +47,27 @@ function groupBy(items, key) {
     }, {});
 }
 const grouped = groupBy(applications, "status");
-console.log(grouped);
-console.log(grouped["Applied"]);
-console.log(grouped["Interview"]);
+// console.log(grouped);
+// console.log(grouped["Applied"]);
+// console.log(grouped["Interview"]);
+// Step 5: Typed Storage Wrapper
+function saveData(key, value) {
+    const result = JSON.stringify(value);
+    localStorage.setItem(key, result);
+}
+function getData(key) {
+    const result = localStorage.getItem(key);
+    if (result === null) {
+        return null;
+    }
+    else {
+        return JSON.parse(result);
+    }
+}
+saveData("username", "Tanishq");
+saveData("age", 19);
+saveData("isStudent", true);
+console.log(getData("username"));
+console.log(getData("age"));
+console.log(getData("isStudent"));
 //# sourceMappingURL=index.js.map
