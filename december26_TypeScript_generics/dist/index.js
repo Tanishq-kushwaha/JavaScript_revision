@@ -11,7 +11,21 @@ function identity(value) {
 function getFirst(items) {
     return items[0];
 }
-console.log(getFirst([10, 20, 30]));
-console.log(getFirst(["HTML", "CSS", "JS"]));
-console.log(getFirst([]));
+// console.log(getFirst([10, 20, 30]));
+// console.log(getFirst(["HTML", "CSS", "JS"]));
+// console.log(getFirst([]));
+// Step 3 — Generic Constraints
+function getName(item) {
+    return item.name;
+}
+const user = {
+    name: "Tanishq",
+    age: 19
+};
+const company = {
+    name: "Google",
+    location: "USA"
+};
+console.log(getName(user));
+console.log(getName(company));
 //# sourceMappingURL=index.js.map
