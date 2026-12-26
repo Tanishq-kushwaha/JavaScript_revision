@@ -19,8 +19,8 @@ function getFirst<T>(items: T[]): T | undefined {
 
 
 // Step 3 — Generic Constraints
-function getName<T extends {name : string}>(item: T): string{
-   return item.name;
+function getName<T extends { name: string }>(item: T): string {
+    return item.name;
 }
 
 const user = {
@@ -33,5 +33,38 @@ const company = {
     location: "USA"
 };
 
-console.log(getName(user));
-console.log(getName(company));
+// console.log(getName(user));
+// console.log(getName(company));
+// console.log(getName(123));
+
+// practical use of Generic Constraints.
+
+const applications = [
+    { company: "Google", status: "Applied" },
+    { company: "Microsoft", status: "Interview" },
+    { company: "Amazon", status: "Applied" },
+    { company: "Netflix", status: "Interview" },
+];
+
+
+function groupBy<T extends object>(
+    items: T[],
+    key: keyof T
+): Record<string, T[]> {
+    return items.reduce<Record<string, T[]>>((acc, item) => {
+        const groupKey = String(item[key]);
+
+        if (!acc[groupKey]) {
+            acc[groupKey] = [];
+        }
+
+        acc[groupKey].push(item);
+        return acc;
+    }, {});
+}
+
+const grouped = groupBy(applications, "status");
+
+console.log(grouped);
+console.log(grouped["Applied"]);
+console.log(grouped["Interview"]);
