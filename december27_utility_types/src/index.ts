@@ -1,12 +1,15 @@
+import type { Product } from "./types.js";
+import type { UpdateProduct } from "./types.js";
+
 // Step 1 — Partial<T>
 
-type Product = {
-    name: string;
-    price: number;
-    stock: number;
-};
+// type Product = {
+//     name: string;
+//     price: number;
+//     stock: number;
+// };
 
-type UpdateProduct = Partial<Product>;
+
 
 
 const updateProduct: UpdateProduct = {
