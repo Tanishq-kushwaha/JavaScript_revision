@@ -31,4 +31,16 @@ const obj4 = {
     stock: 10,
 };
 // obj4.name = "mobile";
+const obj5 = {
+    id: 10,
+    name: "Moto G 20",
+    // price: 32131,//no error 
+    // stock: 54,// no error 
+};
+const obj6 = {
+    id: 10,
+    name: "Moto G 20",
+    price: 32131,
+    stock: 54,
+};
 //# sourceMappingURL=index.js.map

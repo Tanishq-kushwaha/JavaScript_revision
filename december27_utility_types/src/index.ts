@@ -1,6 +1,8 @@
 import type {
     Product,
     UpdateProduct,
+    CreateProduct,
+    UpdateProduct1,
     StockInfo,
     ProductWithoutPrice
 } from "./types.js";
@@ -16,7 +18,7 @@ import type {
 
 
 
-const updateProduct: UpdateProduct = {
+const updateProduct: UpdateProduct1 = {
     name: "tanish",
     // price: "34",//error
 }
@@ -69,3 +71,17 @@ const obj4: LockedProduct = {
 }
 
 // obj4.name = "mobile";
+
+const obj5: UpdateProduct = {
+    id: 10,
+    name: "Moto G 20",
+    // price: 32131,//no error 
+    // stock: 54,// no error 
+}
+
+const obj6 : CreateProduct = {
+    id: 10,
+    name: "Moto G 20",
+    price: 32131,
+    stock: 54,
+}
