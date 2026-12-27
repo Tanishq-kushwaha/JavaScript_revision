@@ -45,3 +45,21 @@ const obj3: StatusCount = {
     Interview: 6,
     Rejected: 7,
 }
+
+// Step 5 — Readonly<T>
+
+// const product: Product = {
+//     name: "Laptop",
+//     price: 50000,
+//     stock: 10,
+// };
+
+type LockedProduct = Readonly<Product>;
+
+const obj4: LockedProduct = {
+    name: "Laptop",
+    price: 50000,
+    stock: 10,
+}
+
+// obj4.name = "mobile";
