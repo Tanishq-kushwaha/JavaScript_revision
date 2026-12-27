@@ -5,3 +5,8 @@ export type Product = {
 };
 
 export type UpdateProduct = Partial<Product>;
+
+export type StockInfo = Pick<Product, "name" | "stock">;
+
+
+export type ProductWithoutPrice = Omit<Product, "price">;

@@ -1,5 +1,9 @@
-import type { Product } from "./types.js";
-import type { UpdateProduct } from "./types.js";
+import type {
+    Product,
+    UpdateProduct,
+    StockInfo,
+    ProductWithoutPrice
+} from "./types.js";
 
 // Step 1 — Partial<T>
 
@@ -19,7 +23,7 @@ const updateProduct: UpdateProduct = {
 
 // Step 2 — Pick<T, K>
 
-type StockInfo = Pick<Product, "name" | "stock">;
+
 
 
 const obj: StockInfo = {
@@ -30,7 +34,6 @@ const obj: StockInfo = {
 
 // Step 3 — Omit<T, K>
 
-type ProductWithoutPrice = Omit<Product, "price">;
 
 const obj2: ProductWithoutPrice = {
     name: "jalebi",
