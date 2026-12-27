@@ -6,4 +6,10 @@ export type Product = {
 export type UpdateProduct = Partial<Product>;
 export type StockInfo = Pick<Product, "name" | "stock">;
 export type ProductWithoutPrice = Omit<Product, "price">;
+type ProductId = {
+    id: number;
+};
+export type ProductWithId = Product & ProductId;
+export type CreateProduct = Pick<ProductWithId, "id" | "name" | "price" | "stock">;
+export {};
 //# sourceMappingURL=types.d.ts.map

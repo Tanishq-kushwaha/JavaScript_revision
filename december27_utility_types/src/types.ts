@@ -18,3 +18,11 @@ type ProductId = {
 }
 
 export type ProductWithId = Product & ProductId;
+
+// Humein do types banane hain:
+// 1. CreateProduct: id, name, price, stock — sab required.
+
+
+export type CreateProduct = Pick<ProductWithId, "id" | "name" | "price" | "stock">;
+
+// 2. UpdateProduct: id required, baaki teen optional.
