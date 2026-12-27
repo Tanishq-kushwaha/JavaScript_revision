@@ -1,14 +1,21 @@
 "use strict";
-// Step 1 — Partial<T>
 Object.defineProperty(exports, "__esModule", { value: true });
+// Step 1 — Partial<T>
+// type Product = {
+//     name: string;
+//     price: number;
+//     stock: number;
+// };
 const updateProduct = {
     name: "tanish",
     // price: "34",//error
 };
+// Step 2 — Pick<T, K>
 const obj = {
     name: "Laptop",
     stock: 15,
 };
+// Step 3 — Omit<T, K>
 const obj2 = {
     name: "jalebi",
     stock: 2,
