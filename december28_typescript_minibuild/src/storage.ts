@@ -34,10 +34,11 @@ export function loadApplications(): Application[] {
                 "Status" in item &&
                 (item.Status === "Applied" ||
                     item.Status === "Interview" ||
-                    item.Status === "Rejected")
+                    item.Status === "Rejected" || item.Company.trim() !== ""
+                  ||item.Role.trim() !== "")
             );
-        });
-    } catch {
-        return [];
-    }
+    });
+} catch {
+    return [];
+}
 }
