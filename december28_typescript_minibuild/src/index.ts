@@ -21,7 +21,7 @@ const data3: Application = {
     Status: "Applied",
 }
 
-let arr: Application[] = [data1, data3];
+export let arr: Application[] = [data1, data3];
 
 
 console.log(validateApplication(data1));
