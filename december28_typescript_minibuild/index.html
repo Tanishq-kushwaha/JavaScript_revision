@@ -1,12 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 28</title>
+    <title>JobTrack — Application Manager</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <h1>day 28</h1>
+    <main class="container">
+        <header class="header">
+            <div>
+                <p class="eyebrow">CAREER DASHBOARD</p>
+                <h1>JobTrack<span>.</span></h1>
+                <p class="subtitle">Keep track of your career journey.</p>
+            </div>
+            <div class="total-card">
+                <span>Total Applications</span>
+                <strong id="totalCount">0</strong>
+            </div>
+        </header>
+
+        <section class="panel">
+            <h2>Add an application</h2>
+
+            <form id="applicationForm">
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="company">Company name</label>
+                        <input
+                            type="text"
+                            id="company"
+                            placeholder="e.g. Google"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="role">Job role</label>
+                        <input
+                            type="text"
+                            id="role"
+                            placeholder="e.g. Frontend Developer"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="status">Application status</label>
+                        <select id="status">
+                            <option value="Applied">Applied</option>
+                            <option value="Interview">Interview</option>
+                            <option value="Rejected">Rejected</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" id="addBtn">Add application <span>+</span></button>
+                <p id="message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="applications-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR RECORDS</p>
+                    <h2>Applications</h2>
+                </div>
+            </div>
+
+            <div id="applicationsList" class="applications-list">
+                <p class="empty-state">Your applications will appear here.</p>
+            </div>
+        </section>
+
+        <footer>
+            Built with TypeScript · Your career, organized.
+        </footer>
+    </main>
+
     <script type="module" src="./dist/index.js"></script>
 </body>
 </html>

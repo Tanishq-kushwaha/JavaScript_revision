@@ -1,3 +1,2 @@
-import type { Application } from "./types.js";
-export declare let arr: Application[];
+export {};
 //# sourceMappingURL=index.d.ts.map
