@@ -11,7 +11,7 @@ const data1 = {
 // Status: "Pending",
 // }
 const data3 = {
-    Company: " ",
+    Company: "Microsoft",
     Role: "Backend Developer",
     Status: "Applied",
 };

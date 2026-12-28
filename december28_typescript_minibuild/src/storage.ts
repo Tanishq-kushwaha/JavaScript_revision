@@ -32,13 +32,16 @@ export function loadApplications(): Application[] {
                 "Role" in item &&
                 typeof item.Role === "string" &&
                 "Status" in item &&
-                (item.Status === "Applied" ||
+                (
+                    item.Status === "Applied" ||
                     item.Status === "Interview" ||
-                    item.Status === "Rejected" || item.Company.trim() !== ""
-                  ||item.Role.trim() !== "")
+                    item.Status === "Rejected"
+                ) &&
+                item.Company.trim() !== "" &&
+                item.Role.trim() !== ""
             );
-    });
-} catch {
-    return [];
-}
+        });
+    } catch {
+        return [];
+    }
 }

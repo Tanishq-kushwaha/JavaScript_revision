@@ -16,7 +16,7 @@ const data1: Application = {
 // }
 
 const data3: Application = {
-    Company: " ",
+    Company: "Microsoft",
     Role: "Backend Developer",
     Status: "Applied",
 }
