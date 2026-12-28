@@ -2,7 +2,22 @@ import type { Application } from "./types.js"
 
 
 const data1: Application = {
-    company: "Google",
-    role: "Frontend Developer",
-    status: "Applied"
+    Company: "Google",
+    Role: "Frontend Developer",
+    Status: "Applied"
 }
+
+
+// const data2: Application = {
+//     Company: "Microsoft",
+// Role: "Backend Developer",
+// Status: "Pending",
+// }
+
+const data3: Application = {
+    Company: "Microsoft",
+    Role: "Backend Developer",
+    Status: "Applied",
+}
+
+let arr: Application[] = [data1, data3];

@@ -1,5 +1,5 @@
 export type Application = {
-    company : string,
-    role: string,
-    status: "Applied" | "Interview" | "Rejected";//String Literal Union Type.
+    Company : string,
+    Role: string,
+    Status: "Applied" | "Interview" | "Rejected";//String Literal Union Type.
 };
