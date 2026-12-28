@@ -1,4 +1,5 @@
 import type { Application } from "./types.js"
+import { validateApplication } from "./validation.js";
 
 
 const data1: Application = {
@@ -15,9 +16,14 @@ const data1: Application = {
 // }
 
 const data3: Application = {
-    Company: "Microsoft",
+    Company: " ",
     Role: "Backend Developer",
     Status: "Applied",
 }
 
 let arr: Application[] = [data1, data3];
+
+
+console.log(validateApplication(data1));
+console.log(validateApplication(data3));
+

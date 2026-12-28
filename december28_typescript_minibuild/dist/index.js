@@ -1,0 +1,20 @@
+import { validateApplication } from "./validation.js";
+const data1 = {
+    Company: "Google",
+    Role: "Frontend Developer",
+    Status: "Applied"
+};
+// const data2: Application = {
+//     Company: "Microsoft",
+// Role: "Backend Developer",
+// Status: "Pending",
+// }
+const data3 = {
+    Company: " ",
+    Role: "Backend Developer",
+    Status: "Applied",
+};
+let arr = [data1, data3];
+console.log(validateApplication(data1));
+console.log(validateApplication(data3));
+//# sourceMappingURL=index.js.map
