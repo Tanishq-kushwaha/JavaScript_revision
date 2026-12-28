@@ -14,7 +14,7 @@ const data3 = {
     Role: "Backend Developer",
     Status: "Applied",
 };
-let arr = [data1, data3];
+export let arr = [data1, data3];
 console.log(validateApplication(data1));
 console.log(validateApplication(data3));
 //# sourceMappingURL=index.js.map

@@ -10,17 +10,34 @@ export function saveApplications(applications: Application[]): void {
 
 // saved applications retrieve
 export function loadApplications(): Application[] {
-    let result = localStorage.getItem("applications");
+    const result = localStorage.getItem("applications");
+
     if (result === null) {
         return [];
     }
-    const parsed: unknown = JSON.parse(result);
-    if (Array.isArray(parsed)) {
-        for(let i = 0; i < parsed.length; i++){
-           typeof parsed[i] === "object" && parsed[i] !== null
+
+    try {
+        const parsed: unknown = JSON.parse(result);
+
+        if (!Array.isArray(parsed)) {
+            return [];
         }
-        return parsed;
-    } else {
+
+        return parsed.filter((item): item is Application => {
+            return (
+                typeof item === "object" &&
+                item !== null &&
+                "Company" in item &&
+                typeof item.Company === "string" &&
+                "Role" in item &&
+                typeof item.Role === "string" &&
+                "Status" in item &&
+                (item.Status === "Applied" ||
+                    item.Status === "Interview" ||
+                    item.Status === "Rejected")
+            );
+        });
+    } catch {
         return [];
     }
 }
