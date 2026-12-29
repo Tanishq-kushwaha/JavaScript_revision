@@ -7,6 +7,7 @@ const dateInput = document.querySelector("#date");
 const sourceInput = document.querySelector("#source");
 const statusSelect = document.querySelector("#status");
 const applicationsList = document.querySelector("#applicationsList");
+const emptyStateTemplate = document.querySelector("#emptyStateTemplate");
 const totalCount = document.querySelector("#totalCount");
 const interviewCount = document.querySelector("#interviewCount");
 const offerCount = document.querySelector("#offerCount");
@@ -18,6 +19,7 @@ if (applicationForm === null ||
     sourceInput === null ||
     statusSelect === null ||
     applicationsList === null ||
+    emptyStateTemplate === null ||
     totalCount === null ||
     interviewCount === null ||
     offerCount === null ||
@@ -25,6 +27,7 @@ if (applicationForm === null ||
     throw new Error("Required HTML elements not found");
 }
 const appList = applicationsList;
+const emptyState = emptyStateTemplate;
 const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
@@ -34,6 +37,10 @@ function renderApplications() {
     total.textContent = String(applications.length);
     interviews.textContent = String(applications.filter(app => app.Status === "Interview").length);
     offers.textContent = String(applications.filter(app => app.Status === "Offer").length);
+    if (applications.length === 0) {
+        appList.append(emptyState.content.cloneNode(true));
+        return;
+    }
     applications.forEach((application) => {
         const card = document.createElement("div");
         const company = document.createElement("h3");
@@ -50,4 +57,25 @@ function renderApplications() {
         appList.append(card);
     });
 }
+applicationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const application = {
+        id: crypto.randomUUID(),
+        Company: companyInput.value.trim(),
+        Role: roleInput.value.trim(),
+        Date: dateInput.value,
+        Source: sourceInput.value.trim(),
+        Status: statusSelect.value,
+    };
+    if (!validateApplication(application)) {
+        message.textContent = "Please complete all fields before saving.";
+        return;
+    }
+    applications.push(application);
+    saveApplications(applications);
+    renderApplications();
+    applicationForm.reset();
+    message.textContent = "Application saved successfully.";
+});
+renderApplications();
 //# sourceMappingURL=index.js.map

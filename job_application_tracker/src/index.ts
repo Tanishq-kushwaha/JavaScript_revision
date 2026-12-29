@@ -16,6 +16,7 @@ const sourceInput = document.querySelector<HTMLInputElement>("#source");
 const statusSelect = document.querySelector<HTMLSelectElement>("#status");
 
 const applicationsList = document.querySelector<HTMLDivElement>("#applicationsList");
+const emptyStateTemplate = document.querySelector<HTMLTemplateElement>("#emptyStateTemplate");
 
 const totalCount = document.querySelector<HTMLSpanElement>("#totalCount");
 const interviewCount = document.querySelector<HTMLSpanElement>("#interviewCount");
@@ -32,6 +33,7 @@ if (applicationForm === null ||
     sourceInput === null ||
     statusSelect === null ||
     applicationsList === null ||
+    emptyStateTemplate === null ||
     totalCount === null ||
     interviewCount === null ||
     offerCount === null ||
@@ -40,6 +42,7 @@ if (applicationForm === null ||
 }
 
 const appList = applicationsList;
+const emptyState = emptyStateTemplate;
 const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
@@ -61,6 +64,11 @@ function renderApplications(): void {
         applications.filter(app => app.Status === "Offer").length
     );
 
+    if (applications.length === 0) {
+        appList.append(emptyState.content.cloneNode(true));
+        return;
+    }
+
     applications.forEach((application) => {
         const card = document.createElement("div");
         const company = document.createElement("h3");
@@ -79,3 +87,29 @@ function renderApplications(): void {
         appList.append(card);
     });
 }
+
+applicationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const application: Application = {
+        id: crypto.randomUUID(),
+        Company: companyInput.value.trim(),
+        Role: roleInput.value.trim(),
+        Date: dateInput.value,
+        Source: sourceInput.value.trim(),
+        Status: statusSelect.value as Application["Status"],
+    };
+
+    if (!validateApplication(application)) {
+        message.textContent = "Please complete all fields before saving.";
+        return;
+    }
+
+    applications.push(application);
+    saveApplications(applications);
+    renderApplications();
+    applicationForm.reset();
+    message.textContent = "Application saved successfully.";
+});
+
+renderApplications();
