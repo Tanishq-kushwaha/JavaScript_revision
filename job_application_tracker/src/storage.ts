@@ -27,16 +27,26 @@ export function loadApplications(): Application[] {
                 "Role" in item &&
                 typeof item.Role === "string" &&
                 "Status" in item &&
+                "id" in item &&
+                typeof item.id === "string" &&
+                "Date" in item &&
+                typeof item.Date === "string" &&
+                "Source" in item &&
+                typeof item.Source === "string" &&
+                "Status" in item &&
                 (
                     item.Status === "Applied" ||
                     item.Status === "Interview" ||
-                    item.Status === "Rejected"
+                    item.Status === "Rejected" ||
+                    item.Status === "Offer"
                 ) &&
                 item.Company.trim() !== "" &&
-                item.Role.trim() !== ""
+                item.Role.trim() !== "" &&
+                item.Date.trim() !== "" &&
+                item.Source.trim() !== ""
             );
         });
-    } catch (error) {
+    } catch {
         return [];
     }
 }
