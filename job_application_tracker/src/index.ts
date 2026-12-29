@@ -39,10 +39,43 @@ if (applicationForm === null ||
     throw new Error("Required HTML elements not found");
 }
 
+const appList = applicationsList;
+const total = totalCount;
+const interviews = interviewCount;
+const offers = offerCount;
+
 let applications: Application[] = loadApplications();
 
 
 
 function renderApplications(): void {
+    appList.replaceChildren();
 
+    total.textContent = String(applications.length);
+
+    interviews.textContent = String(
+        applications.filter(app => app.Status === "Interview").length
+    );
+
+    offers.textContent = String(
+        applications.filter(app => app.Status === "Offer").length
+    );
+
+    applications.forEach((application) => {
+        const card = document.createElement("div");
+        const company = document.createElement("h3");
+        const role = document.createElement("p");
+        const date = document.createElement("p");
+        const source = document.createElement("p");
+        const status = document.createElement("span");
+
+        company.textContent = application.Company;
+        role.textContent = application.Role;
+        date.textContent = application.Date;
+        source.textContent = application.Source;
+        status.textContent = application.Status;
+
+        card.append(company, role, date, source, status);
+        appList.append(card);
+    });
 }
