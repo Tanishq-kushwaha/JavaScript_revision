@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f5ef">
+    <title>APPLY — Career Command Center</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <aside class="sidebar">
+            <a href="#" class="brand">
+                <span class="brand-icon">A.</span>
+                <span>APPLY<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav>
+                <a href="#" class="nav-item active">
+                    <span>▦</span> Overview
+                </a>
+                <a href="#applications" class="nav-item">
+                    <span>▤</span> Applications
+                </a>
+                <a href="#add-application" class="nav-item">
+                    <span>＋</span> Add application
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile-avatar">TK</div>
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal account</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <span class="eyebrow">CAREER MANAGEMENT / 2026</span>
+                    <h1>Your career, <span>in progress.</span></h1>
+                    <p class="subtitle">One place to organize every opportunity.</p>
+                </div>
+
+                <a href="#add-application" class="primary-button">
+                    + Add application
+                </a>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card featured">
+                    <span class="stat-label">TOTAL APPLICATIONS</span>
+                    <strong id="totalCount">0</strong>
+                    <span class="stat-note">Your career journey at a glance</span>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-label">IN PROGRESS</span>
+                    <strong id="interviewCount">0</strong>
+                    <span class="stat-note">Interview stage</span>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-label">OFFERS RECEIVED</span>
+                    <strong id="offerCount">0</strong>
+                    <span class="stat-note">Opportunities converted</span>
+                </article>
+            </section>
+
+            <section class="content-grid">
+
+                <section class="applications-section" id="applications">
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">YOUR PIPELINE</span>
+                            <h2>Applications</h2>
+                        </div>
+                        <span class="live-indicator">● LIVE TRACKER</span>
+                    </div>
+
+                    <div class="application-list" id="applicationsList">
+                        <div class="empty-state">
+                            <span class="empty-icon">↗</span>
+                            <h3>Your next opportunity starts here.</h3>
+                            <p>Add your first application to start tracking your progress.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <aside class="form-panel" id="add-application">
+                    <div class="form-heading">
+                        <span class="eyebrow">NEW OPPORTUNITY</span>
+                        <h2>Add application<span class="brand-dot">.</span></h2>
+                        <p>Keep every opportunity documented.</p>
+                    </div>
+
+                    <form id="applicationForm">
+
+                        <label for="company">Company name</label>
+                        <input type="text" id="company" placeholder="e.g. Google" required>
+
+                        <label for="role">Job role</label>
+                        <input type="text" id="role" placeholder="e.g. Frontend Developer" required>
+
+                        <label for="date">Application date</label>
+                        <input type="date" id="date" required>
+
+                        <label for="source">Where did you find it?</label>
+                        <input type="text" id="source" placeholder="e.g. LinkedIn" required>
+
+                        <label for="status">Current status</label>
+                        <select id="status" required>
+                            <option value="Applied">Applied</option>
+                            <option value="Interview">Interview</option>
+                            <option value="Rejected">Rejected</option>
+                            <option value="Offer">Offer</option>
+                        </select>
+
+                        <button type="submit" class="submit-button">
+                            Save application <span>↗</span>
+                        </button>
+
+                        <p id="message" class="form-message" aria-live="polite"></p>
+                    </form>
+                </aside>
+
+            </section>
+
+            <footer>
+                <span>APPLY. — YOUR CAREER, ORGANIZED.</span>
+                <span>BUILT WITH PURPOSE.</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script type="module" src="./dist/index.js"></script>
+</body>
+
+</html>
