@@ -40,6 +40,12 @@ if (applicationForm === null ||
     message === null) {
     throw new Error("Required HTML elements not found");
 }
+// aliases
+const companyField = companyInput;
+const roleField = roleInput;
+const dateField = dateInput;
+const sourceField = sourceInput;
+const statusField = statusSelect;
 
 const appList = applicationsList;
 const emptyState = emptyStateTemplate;
@@ -77,13 +83,38 @@ function renderApplications(): void {
         const source = document.createElement("p");
         const status = document.createElement("span");
 
+
+        //edit button 
+        const editButton = document.createElement("button");
+        editButton.textContent = "Edit";
+        editButton.addEventListener("click", () => {
+            companyField.value = application.Company;
+            roleField.value = application.Role;
+            dateField.value = application.Date;
+            sourceField.value = application.Source;
+            statusField.value = application.Status;
+        });
+
+        //delete button
+        const deleteButton = document.createElement("button");
+        deleteButton.textContent = "Delete";
+
+        deleteButton.addEventListener("click", () => {
+            const result = applications.filter((app) => {
+                return app.id !== application.id;
+            });
+            applications = result;
+            saveApplications(applications);
+            renderApplications();
+        });
+
         company.textContent = application.Company;
         role.textContent = application.Role;
         date.textContent = application.Date;
         source.textContent = application.Source;
         status.textContent = application.Status;
 
-        card.append(company, role, date, source, status);
+        card.append(company, role, date, source, status, editButton, deleteButton);
         appList.append(card);
     });
 }
