@@ -45,14 +45,18 @@ const interviews = interviewCount;
 const offers = offerCount;
 const searchField = searchInput;
 const statusFilterField = statusFilter;
+const form = applicationForm;
 let applications = loadApplications();
 let editingId = null;
 function renderApplications() {
     appList.replaceChildren();
     const searchTerm = searchField.value.trim().toLowerCase();
+    const selectedStatus = statusFilterField.value;
     const filteredApplications = applications.filter((app) => {
-        return (app.Company.toLowerCase().includes(searchTerm) ||
-            app.Role.toLowerCase().includes(searchTerm));
+        const matchesSearch = app.Company.toLowerCase().includes(searchTerm) ||
+            app.Role.toLowerCase().includes(searchTerm);
+        const matchesStatus = selectedStatus === "All" || app.Status === selectedStatus;
+        return matchesSearch && matchesStatus;
     });
     total.textContent = String(applications.length);
     interviews.textContent = String(applications.filter(app => app.Status === "Interview").length);
@@ -93,6 +97,10 @@ function renderApplications() {
             const result = applications.filter((app) => {
                 return app.id !== application.id;
             });
+            if (editingId === application.id) {
+                editingId = null;
+                form.reset();
+            }
             applications = result;
             saveApplications(applications);
             renderApplications();
@@ -106,7 +114,7 @@ function renderApplications() {
         appList.append(card);
     });
 }
-applicationForm.addEventListener("submit", (event) => {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
     const application = {
         id: editingId ?? crypto.randomUUID(),
@@ -130,11 +138,14 @@ applicationForm.addEventListener("submit", (event) => {
     }
     saveApplications(applications);
     renderApplications();
-    applicationForm.reset();
+    form.reset();
     editingId = null;
     message.textContent = "Application saved successfully.";
 });
 searchField.addEventListener("input", () => {
+    renderApplications();
+});
+statusFilterField.addEventListener("change", () => {
     renderApplications();
 });
 renderApplications();

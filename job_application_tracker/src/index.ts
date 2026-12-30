@@ -59,6 +59,7 @@ const interviews = interviewCount;
 const offers = offerCount;
 const searchField = searchInput;
 const statusFilterField = statusFilter;
+const form = applicationForm;
 
 
 let applications: Application[] = loadApplications();
@@ -72,11 +73,17 @@ function renderApplications(): void {
 
     const searchTerm = searchField.value.trim().toLowerCase();
 
+    const selectedStatus = statusFilterField.value;
+
     const filteredApplications = applications.filter((app) => {
-        return (
+        const matchesSearch =
             app.Company.toLowerCase().includes(searchTerm) ||
-            app.Role.toLowerCase().includes(searchTerm)
-        );
+            app.Role.toLowerCase().includes(searchTerm);
+
+        const matchesStatus =
+            selectedStatus === "All" || app.Status === selectedStatus;
+
+        return matchesSearch && matchesStatus;
     });
 
 
@@ -133,6 +140,10 @@ function renderApplications(): void {
             const result = applications.filter((app) => {
                 return app.id !== application.id;
             });
+            if (editingId === application.id) {
+                editingId = null;
+                form.reset();
+            }
             applications = result;
             saveApplications(applications);
             renderApplications();
@@ -149,7 +160,7 @@ function renderApplications(): void {
     });
 }
 
-applicationForm.addEventListener("submit", (event) => {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const application: Application = {
@@ -177,12 +188,16 @@ applicationForm.addEventListener("submit", (event) => {
 
     saveApplications(applications);
     renderApplications();
-    applicationForm.reset();
+    form.reset();
     editingId = null;
     message.textContent = "Application saved successfully.";
 });
 
 searchField.addEventListener("input", () => {
+    renderApplications();
+});
+
+statusFilterField.addEventListener("change", () => {
     renderApplications();
 });
 
