@@ -17,6 +17,7 @@ const statusSelect = document.querySelector<HTMLSelectElement>("#status");
 
 const applicationsList = document.querySelector<HTMLDivElement>("#applicationsList");
 const searchInput = document.querySelector<HTMLInputElement>("#searchInput");
+const statusFilter = document.querySelector<HTMLSelectElement>("#statusFilter");
 const emptyStateTemplate = document.querySelector<HTMLTemplateElement>("#emptyStateTemplate");
 
 const totalCount = document.querySelector<HTMLSpanElement>("#totalCount");
@@ -39,7 +40,8 @@ if (applicationForm === null ||
     interviewCount === null ||
     offerCount === null ||
     message === null ||
-    searchInput === null) {
+    searchInput === null ||
+    statusFilter === null) {
     throw new Error("Required HTML elements not found");
 }
 // Store non-null DOM references in aliases
@@ -56,6 +58,8 @@ const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
 const searchField = searchInput;
+const statusFilterField = statusFilter;
+
 
 let applications: Application[] = loadApplications();
 
@@ -86,8 +90,15 @@ function renderApplications(): void {
         applications.filter(app => app.Status === "Offer").length
     );
 
-    if (applications.length === 0) {
-        appList.append(emptyState.content.cloneNode(true));
+    if (filteredApplications.length === 0) {
+        if (applications.length === 0) {
+            appList.append(emptyState.content.cloneNode(true));
+        } else {
+            const noResults = document.createElement("p");
+            noResults.textContent = "No matching applications found.";
+            appList.append(noResults);
+        }
+
         return;
     }
 

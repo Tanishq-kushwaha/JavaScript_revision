@@ -8,6 +8,7 @@ const sourceInput = document.querySelector("#source");
 const statusSelect = document.querySelector("#status");
 const applicationsList = document.querySelector("#applicationsList");
 const searchInput = document.querySelector("#searchInput");
+const statusFilter = document.querySelector("#statusFilter");
 const emptyStateTemplate = document.querySelector("#emptyStateTemplate");
 const totalCount = document.querySelector("#totalCount");
 const interviewCount = document.querySelector("#interviewCount");
@@ -26,7 +27,8 @@ if (applicationForm === null ||
     interviewCount === null ||
     offerCount === null ||
     message === null ||
-    searchInput === null) {
+    searchInput === null ||
+    statusFilter === null) {
     throw new Error("Required HTML elements not found");
 }
 // Store non-null DOM references in aliases
@@ -42,6 +44,7 @@ const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
 const searchField = searchInput;
+const statusFilterField = statusFilter;
 let applications = loadApplications();
 let editingId = null;
 function renderApplications() {
@@ -54,8 +57,15 @@ function renderApplications() {
     total.textContent = String(applications.length);
     interviews.textContent = String(applications.filter(app => app.Status === "Interview").length);
     offers.textContent = String(applications.filter(app => app.Status === "Offer").length);
-    if (applications.length === 0) {
-        appList.append(emptyState.content.cloneNode(true));
+    if (filteredApplications.length === 0) {
+        if (applications.length === 0) {
+            appList.append(emptyState.content.cloneNode(true));
+        }
+        else {
+            const noResults = document.createElement("p");
+            noResults.textContent = "No matching applications found.";
+            appList.append(noResults);
+        }
         return;
     }
     filteredApplications.forEach((application) => {
