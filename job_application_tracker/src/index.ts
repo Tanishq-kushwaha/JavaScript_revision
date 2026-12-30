@@ -56,6 +56,8 @@ const offers = offerCount;
 
 let applications: Application[] = loadApplications();
 
+let editingId: string | null = null;
+
 
 
 function renderApplications(): void {
@@ -94,6 +96,9 @@ function renderApplications(): void {
             dateField.value = application.Date;
             sourceField.value = application.Source;
             statusField.value = application.Status;
+
+
+            editingId = application.id;
         });
 
         //delete button
