@@ -12,6 +12,7 @@ const totalCount = document.querySelector("#totalCount");
 const interviewCount = document.querySelector("#interviewCount");
 const offerCount = document.querySelector("#offerCount");
 const message = document.querySelector("#message");
+//null checking 
 if (applicationForm === null ||
     companyInput === null ||
     roleInput === null ||
@@ -26,7 +27,8 @@ if (applicationForm === null ||
     message === null) {
     throw new Error("Required HTML elements not found");
 }
-// aliases
+// Store non-null DOM references in aliases
+// so they can be safely accessed inside callback functions.
 const companyField = companyInput;
 const roleField = roleInput;
 const dateField = dateInput;
@@ -38,6 +40,7 @@ const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
 let applications = loadApplications();
+let editingId = null;
 function renderApplications() {
     appList.replaceChildren();
     total.textContent = String(applications.length);
@@ -63,6 +66,7 @@ function renderApplications() {
             dateField.value = application.Date;
             sourceField.value = application.Source;
             statusField.value = application.Status;
+            editingId = application.id;
         });
         //delete button
         const deleteButton = document.createElement("button");
@@ -87,7 +91,7 @@ function renderApplications() {
 applicationForm.addEventListener("submit", (event) => {
     event.preventDefault();
     const application = {
-        id: crypto.randomUUID(),
+        id: editingId ?? crypto.randomUUID(),
         Company: companyInput.value.trim(),
         Role: roleInput.value.trim(),
         Date: dateInput.value,
@@ -98,10 +102,18 @@ applicationForm.addEventListener("submit", (event) => {
         message.textContent = "Please complete all fields before saving.";
         return;
     }
-    applications.push(application);
+    if (editingId !== null) {
+        applications = applications.map((app) => {
+            return app.id === editingId ? application : app;
+        });
+    }
+    else {
+        applications.push(application);
+    }
     saveApplications(applications);
     renderApplications();
     applicationForm.reset();
+    editingId = null;
     message.textContent = "Application saved successfully.";
 });
 renderApplications();

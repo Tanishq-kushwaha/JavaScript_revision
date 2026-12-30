@@ -129,7 +129,7 @@ applicationForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const application: Application = {
-        id: crypto.randomUUID(),
+        id: editingId ?? crypto.randomUUID(),
         Company: companyInput.value.trim(),
         Role: roleInput.value.trim(),
         Date: dateInput.value,
@@ -142,10 +142,19 @@ applicationForm.addEventListener("submit", (event) => {
         return;
     }
 
-    applications.push(application);
+    if (editingId !== null) {
+        applications = applications.map((app) => {
+            return app.id === editingId ? application : app;
+        });
+    } else {
+        applications.push(application);
+    }
+
+
     saveApplications(applications);
     renderApplications();
     applicationForm.reset();
+    editingId = null;
     message.textContent = "Application saved successfully.";
 });
 
