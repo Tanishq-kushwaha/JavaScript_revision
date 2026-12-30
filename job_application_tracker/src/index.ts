@@ -25,7 +25,7 @@ const offerCount = document.querySelector<HTMLSpanElement>("#offerCount");
 const message = document.querySelector<HTMLParagraphElement>("#message");
 
 
-
+//null checking 
 if (applicationForm === null ||
     companyInput === null ||
     roleInput === null ||
@@ -40,7 +40,8 @@ if (applicationForm === null ||
     message === null) {
     throw new Error("Required HTML elements not found");
 }
-// aliases
+// Store non-null DOM references in aliases
+// so they can be safely accessed inside callback functions.
 const companyField = companyInput;
 const roleField = roleInput;
 const dateField = dateInput;
