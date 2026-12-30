@@ -129,13 +129,13 @@ applicationForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const application: Application = {
-        id: editingId ?? crypto.randomUUID(),
-        Company: companyInput.value.trim(),
-        Role: roleInput.value.trim(),
-        Date: dateInput.value,
-        Source: sourceInput.value.trim(),
-        Status: statusSelect.value as Application["Status"],
-    };
+    id: editingId ?? crypto.randomUUID(),
+    Company: companyField.value.trim(),
+    Role: roleField.value.trim(),
+    Date: dateField.value,
+    Source: sourceField.value.trim(),
+    Status: statusField.value as Application["Status"],
+};
 
     if (!validateApplication(application)) {
         message.textContent = "Please complete all fields before saving.";
