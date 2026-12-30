@@ -46,6 +46,11 @@ let applications = loadApplications();
 let editingId = null;
 function renderApplications() {
     appList.replaceChildren();
+    const searchTerm = searchField.value.trim().toLowerCase();
+    const filteredApplications = applications.filter((app) => {
+        return (app.Company.toLowerCase().includes(searchTerm) ||
+            app.Role.toLowerCase().includes(searchTerm));
+    });
     total.textContent = String(applications.length);
     interviews.textContent = String(applications.filter(app => app.Status === "Interview").length);
     offers.textContent = String(applications.filter(app => app.Status === "Offer").length);
@@ -53,7 +58,7 @@ function renderApplications() {
         appList.append(emptyState.content.cloneNode(true));
         return;
     }
-    applications.forEach((application) => {
+    filteredApplications.forEach((application) => {
         const card = document.createElement("div");
         const company = document.createElement("h3");
         const role = document.createElement("p");
@@ -118,6 +123,9 @@ applicationForm.addEventListener("submit", (event) => {
     applicationForm.reset();
     editingId = null;
     message.textContent = "Application saved successfully.";
+});
+searchField.addEventListener("input", () => {
+    renderApplications();
 });
 renderApplications();
 //# sourceMappingURL=index.js.map

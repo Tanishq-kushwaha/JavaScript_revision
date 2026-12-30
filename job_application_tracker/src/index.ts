@@ -66,6 +66,16 @@ let editingId: string | null = null;
 function renderApplications(): void {
     appList.replaceChildren();
 
+    const searchTerm = searchField.value.trim().toLowerCase();
+
+    const filteredApplications = applications.filter((app) => {
+        return (
+            app.Company.toLowerCase().includes(searchTerm) ||
+            app.Role.toLowerCase().includes(searchTerm)
+        );
+    });
+
+
     total.textContent = String(applications.length);
 
     interviews.textContent = String(
@@ -81,7 +91,7 @@ function renderApplications(): void {
         return;
     }
 
-    applications.forEach((application) => {
+    filteredApplications.forEach((application) => {
         const card = document.createElement("div");
         const company = document.createElement("h3");
         const role = document.createElement("p");
@@ -159,6 +169,10 @@ applicationForm.addEventListener("submit", (event) => {
     applicationForm.reset();
     editingId = null;
     message.textContent = "Application saved successfully.";
+});
+
+searchField.addEventListener("input", () => {
+    renderApplications();
 });
 
 renderApplications();
