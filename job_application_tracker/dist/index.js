@@ -7,6 +7,7 @@ const dateInput = document.querySelector("#date");
 const sourceInput = document.querySelector("#source");
 const statusSelect = document.querySelector("#status");
 const applicationsList = document.querySelector("#applicationsList");
+const searchInput = document.querySelector("#searchInput");
 const emptyStateTemplate = document.querySelector("#emptyStateTemplate");
 const totalCount = document.querySelector("#totalCount");
 const interviewCount = document.querySelector("#interviewCount");
@@ -24,7 +25,8 @@ if (applicationForm === null ||
     totalCount === null ||
     interviewCount === null ||
     offerCount === null ||
-    message === null) {
+    message === null ||
+    searchInput === null) {
     throw new Error("Required HTML elements not found");
 }
 // Store non-null DOM references in aliases
@@ -39,6 +41,7 @@ const emptyState = emptyStateTemplate;
 const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
+const searchField = searchInput;
 let applications = loadApplications();
 let editingId = null;
 function renderApplications() {

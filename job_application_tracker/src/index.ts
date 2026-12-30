@@ -16,6 +16,7 @@ const sourceInput = document.querySelector<HTMLInputElement>("#source");
 const statusSelect = document.querySelector<HTMLSelectElement>("#status");
 
 const applicationsList = document.querySelector<HTMLDivElement>("#applicationsList");
+const searchInput = document.querySelector<HTMLInputElement>("#searchInput");
 const emptyStateTemplate = document.querySelector<HTMLTemplateElement>("#emptyStateTemplate");
 
 const totalCount = document.querySelector<HTMLSpanElement>("#totalCount");
@@ -37,7 +38,8 @@ if (applicationForm === null ||
     totalCount === null ||
     interviewCount === null ||
     offerCount === null ||
-    message === null) {
+    message === null ||
+    searchInput === null) {
     throw new Error("Required HTML elements not found");
 }
 // Store non-null DOM references in aliases
@@ -53,6 +55,7 @@ const emptyState = emptyStateTemplate;
 const total = totalCount;
 const interviews = interviewCount;
 const offers = offerCount;
+const searchField = searchInput;
 
 let applications: Application[] = loadApplications();
 
@@ -129,13 +132,13 @@ applicationForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
     const application: Application = {
-    id: editingId ?? crypto.randomUUID(),
-    Company: companyField.value.trim(),
-    Role: roleField.value.trim(),
-    Date: dateField.value,
-    Source: sourceField.value.trim(),
-    Status: statusField.value as Application["Status"],
-};
+        id: editingId ?? crypto.randomUUID(),
+        Company: companyField.value.trim(),
+        Role: roleField.value.trim(),
+        Date: dateField.value,
+        Source: sourceField.value.trim(),
+        Status: statusField.value as Application["Status"],
+    };
 
     if (!validateApplication(application)) {
         message.textContent = "Please complete all fields before saving.";
