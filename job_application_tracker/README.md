@@ -14,6 +14,12 @@ A TypeScript-based job application tracker that helps users organize and manage 
 - Form validation for required fields.
 - Data persists after page reload.
 
+## Screenshots
+
+### Dashboard
+
+![APPLY Dashboard](screenshots/dashboard.png)
+
 ## Tech Stack
 
 - HTML5
