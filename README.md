@@ -1,8 +1,14 @@
 # 🚀 JavaScript & TypeScript Learning Journey
 
-\<p align="center">   \<strong>30 Days of Consistent Learning, Coding, Debugging & Building\</strong>   \<br>   From JavaScript fundamentals to TypeScript and a practical Job Application Tracker. \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-Learning%20Complete-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Learning">
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/JavaScript-Learning%20Complete-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Learning%20Complete-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript Learning">   \<img src="[https://img.shields.io/badge/TypeScript-Learning%20Complete-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Learning%20Complete-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript Learning">   \<img src="[https://img.shields.io/badge/Git%20%26%20GitHub-Practice-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Git%20%26%20GitHub-Practice-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Git and GitHub">   \<img src="[https://img.shields.io/badge/Day%2031-In%20Progress-orange?style=for-the-badge](https://img.shields.io/badge/Day%2031-In%20Progress-orange?style=for-the-badge)" alt="Day 31 in progress"> \</p>
+  <img src="https://img.shields.io/badge/TypeScript-Learning%20Complete-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Learning">
+
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Practice-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub">
+
+  <img src="https://img.shields.io/badge/Day%2031-In%20Progress-orange?style=for-the-badge" alt="Day 31 in progress">
+</p>
 
 ---
 
@@ -35,16 +41,16 @@ The journey also includes a practical project: a **Job Application Tracker** bui
 
 | Learning Area                            | Progress       |
 | ---------------------------------------- | -------------- |
-| JavaScript Fundamentals                  | ✅ Completed    |
-| DOM & Browser APIs                       | ✅ Completed    |
-| Asynchronous JavaScript                  | ✅ Completed    |
-| JavaScript Modules                       | ✅ Completed    |
-| OOP & Prototypes                         | ✅ Completed    |
-| Error Handling & Event Loop              | ✅ Completed    |
-| Git & GitHub                             | ✅ Practised    |
-| TypeScript Fundamentals                  | ✅ Completed    |
-| TypeScript Generics & Utility Types      | ✅ Completed    |
-| Practical TypeScript Project             | ✅ Completed    |
+| JavaScript Fundamentals                  | ✅ Completed   |
+| DOM & Browser APIs                       | ✅ Completed   |
+| Asynchronous JavaScript                  | ✅ Completed   |
+| JavaScript Modules                       | ✅ Completed   |
+| OOP & Prototypes                         | ✅ Completed   |
+| Error Handling & Event Loop              | ✅ Completed   |
+| Git & GitHub                             | ✅ Practised   |
+| TypeScript Fundamentals                  | ✅ Completed   |
+| TypeScript Generics & Utility Types      | ✅ Completed   |
+| Practical TypeScript Project             | ✅ Completed   |
 | Project Documentation & Final Assessment | 🟡 In Progress |
 
 **Current milestone:** Day 31 — Ship, Document & Monthly Assessment.
@@ -468,8 +474,6 @@ A practical TypeScript project developed as part of this learning journey.
 
 ### Screenshot
 
-
-
 ### Known Limitations
 
 - Data is stored in the current browser's Local Storage.
@@ -518,7 +522,7 @@ JavaScript_revision/
 └── README.md
 ```
 
-*Note: Day 20's GitHub workflow practice is documented in the learning progress above; it does not have a separate Day 20 directory.*
+_Note: Day 20's GitHub workflow practice is documented in the learning progress above; it does not have a separate Day 20 directory._
 
 ---
 
