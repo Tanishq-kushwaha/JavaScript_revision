@@ -338,6 +338,49 @@ h1 span {
 }
 
 
+
+/* Search and Status Filter */
+
+.filter-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 170px;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.filter-bar input,
+.filter-bar select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 13px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: #fbfcf8;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: .2s;
+}
+
+.filter-bar input:focus,
+.filter-bar select:focus {
+    border-color: #91b75f;
+    box-shadow: 0 0 0 3px #c7f36b33;
+}
+
+.filter-bar input::placeholder {
+    color: #aab0a8;
+}
+
+/* Stack search and filter on smaller screens */
+@media (max-width: 500px) {
+    .filter-bar {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 /* Application Cards */
 
 .application-card {
@@ -427,6 +470,7 @@ h1 span {
         flex: 1;
     }
 }
+
 
 
 /* Form */
