@@ -1,133 +1,240 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+    <!-- Basic document metadata -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f5f5ef">
+
+    <!-- Browser tab title -->
     <title>APPLY — Career Command Center</title>
+
+    <!-- Main stylesheet -->
     <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
 
+    <!-- Main application layout: Sidebar + Dashboard -->
     <div class="app-layout">
 
+        <!-- Sidebar navigation -->
         <aside class="sidebar">
+
+            <!-- Application branding -->
             <a href="#" class="brand">
                 <span class="brand-icon">A.</span>
                 <span>APPLY<span class="brand-dot">.</span></span>
             </a>
 
+            <!-- Workspace navigation -->
             <div class="workspace-label">WORKSPACE</div>
 
             <nav>
                 <a href="#" class="nav-item active">
                     <span>▦</span> Overview
                 </a>
+
                 <a href="#applications" class="nav-item">
                     <span>▤</span> Applications
                 </a>
+
                 <a href="#add-application" class="nav-item">
                     <span>＋</span> Add application
                 </a>
             </nav>
 
+            <!-- Sidebar profile information -->
             <div class="sidebar-bottom">
                 <div class="profile-avatar">TK</div>
+
                 <div>
                     <strong>My Workspace</strong>
                     <small>Personal account</small>
                 </div>
             </div>
+
         </aside>
 
+        <!-- Main dashboard content -->
         <main class="main-content">
 
+            <!-- Dashboard heading and primary action -->
             <header class="topbar">
+
                 <div>
                     <span class="eyebrow">CAREER MANAGEMENT / 2026</span>
+
                     <h1>Your career, <span>in progress.</span></h1>
-                    <p class="subtitle">One place to organize every opportunity.</p>
+
+                    <p class="subtitle">
+                        One place to organize every opportunity.
+                    </p>
                 </div>
 
+                <!-- Navigate to application form -->
                 <a href="#add-application" class="primary-button">
                     + Add application
                 </a>
+
             </header>
 
+            <!-- Application statistics dashboard -->
             <section class="stats-grid">
+
+                <!-- Total number of applications -->
                 <article class="stat-card featured">
                     <span class="stat-label">TOTAL APPLICATIONS</span>
                     <strong id="totalCount">0</strong>
-                    <span class="stat-note">Your career journey at a glance</span>
+                    <span class="stat-note">
+                        Your career journey at a glance
+                    </span>
                 </article>
 
+                <!-- Applications currently in interview stage -->
                 <article class="stat-card">
                     <span class="stat-label">IN PROGRESS</span>
                     <strong id="interviewCount">0</strong>
                     <span class="stat-note">Interview stage</span>
                 </article>
 
+                <!-- Total offers received -->
                 <article class="stat-card">
                     <span class="stat-label">OFFERS RECEIVED</span>
                     <strong id="offerCount">0</strong>
                     <span class="stat-note">Opportunities converted</span>
                 </article>
+
             </section>
 
+            <!-- Main content: Application list + Application form -->
             <section class="content-grid">
 
+                <!-- Application tracking section -->
                 <section class="applications-section" id="applications">
+
+                    <!-- Application section heading -->
                     <div class="section-heading">
+
                         <div>
                             <span class="eyebrow">YOUR PIPELINE</span>
                             <h2>Applications</h2>
                         </div>
-                        <span class="live-indicator">● LIVE TRACKER</span>
-                    </div>
-                    <input type="search" id="searchInput" placeholder="Search company or role..."
-                        aria-label="Search applications by company or role">
 
-                    <select id="statusFilter" aria-label="Filter applications by status">
-                        <option value="All">All Statuses</option>
-                        <option value="Applied">Applied</option>
-                        <option value="Interview">Interview</option>
-                        <option value="Rejected">Rejected</option>
-                        <option value="Offer">Offer</option>
-                    </select>
+                        <span class="live-indicator">
+                            ● LIVE TRACKER
+                        </span>
+
+                    </div>
+
+                    <!-- Search and status filtering controls -->
+                    <div class="filter-bar">
+
+                        <!-- Search applications by company or job role -->
+                        <input
+                            type="search"
+                            id="searchInput"
+                            placeholder="Search company or role..."
+                            aria-label="Search applications by company or role"
+                        >
+
+                        <!-- Filter applications by their current status -->
+                        <select
+                            id="statusFilter"
+                            aria-label="Filter applications by status"
+                        >
+                            <option value="All">All Statuses</option>
+                            <option value="Applied">Applied</option>
+                            <option value="Interview">Interview</option>
+                            <option value="Rejected">Rejected</option>
+                            <option value="Offer">Offer</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Dynamic application cards are rendered here by TypeScript -->
                     <div class="application-list" id="applicationsList">
+
+                        <!-- Empty state displayed when no applications exist -->
                         <template id="emptyStateTemplate">
+
                             <div class="empty-state">
                                 <span class="empty-icon">↗</span>
-                                <h3>Your next opportunity starts here.</h3>
-                                <p>Add your first application to start tracking your progress.</p>
+
+                                <h3>
+                                    Your next opportunity starts here.
+                                </h3>
+
+                                <p>
+                                    Add your first application to start tracking your progress.
+                                </p>
                             </div>
+
                         </template>
+
                     </div>
+
                 </section>
 
+                <!-- New application form panel -->
                 <aside class="form-panel" id="add-application">
+
+                    <!-- Form heading -->
                     <div class="form-heading">
+
                         <span class="eyebrow">NEW OPPORTUNITY</span>
-                        <h2>Add application<span class="brand-dot">.</span></h2>
-                        <p>Keep every opportunity documented.</p>
+
+                        <h2>
+                            Add application<span class="brand-dot">.</span>
+                        </h2>
+
+                        <p>
+                            Keep every opportunity documented.
+                        </p>
+
                     </div>
 
+                    <!-- Application submission form -->
                     <form id="applicationForm">
 
+                        <!-- Company information -->
                         <label for="company">Company name</label>
-                        <input type="text" id="company" placeholder="e.g. Google" required>
+                        <input
+                            type="text"
+                            id="company"
+                            placeholder="e.g. Google"
+                            required
+                        >
 
+                        <!-- Job role information -->
                         <label for="role">Job role</label>
-                        <input type="text" id="role" placeholder="e.g. Frontend Developer" required>
+                        <input
+                            type="text"
+                            id="role"
+                            placeholder="e.g. Frontend Developer"
+                            required
+                        >
 
+                        <!-- Application date -->
                         <label for="date">Application date</label>
-                        <input type="date" id="date" required>
+                        <input
+                            type="date"
+                            id="date"
+                            required
+                        >
 
+                        <!-- Application source -->
                         <label for="source">Where did you find it?</label>
-                        <input type="text" id="source" placeholder="e.g. LinkedIn" required>
+                        <input
+                            type="text"
+                            id="source"
+                            placeholder="e.g. LinkedIn"
+                            required
+                        >
 
+                        <!-- Current application status -->
                         <label for="status">Current status</label>
                         <select id="status" required>
                             <option value="Applied">Applied</option>
@@ -136,25 +243,37 @@
                             <option value="Offer">Offer</option>
                         </select>
 
+                        <!-- Submit application form -->
                         <button type="submit" class="submit-button">
                             Save application <span>↗</span>
                         </button>
 
-                        <p id="message" class="form-message" aria-live="polite"></p>
+                        <!-- Dynamic validation and success messages -->
+                        <p
+                            id="message"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
                     </form>
+
                 </aside>
 
             </section>
 
+            <!-- Dashboard footer -->
             <footer>
                 <span>APPLY. — YOUR CAREER, ORGANIZED.</span>
                 <span>BUILT WITH PURPOSE.</span>
             </footer>
 
         </main>
+
     </div>
 
+    <!-- Load compiled TypeScript JavaScript module -->
     <script type="module" src="./dist/index.js"></script>
-</body>
 
+</body>
 </html>
+```

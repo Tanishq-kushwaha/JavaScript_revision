@@ -111,16 +111,22 @@ function renderApplications(): void {
 
     filteredApplications.forEach((application) => {
         const card = document.createElement("div");
+        card.className = "application-card";
         const company = document.createElement("h3");
         const role = document.createElement("p");
         const date = document.createElement("p");
         const source = document.createElement("p");
         const status = document.createElement("span");
+        const details = document.createElement("div");
+        details.className = "application-details";
 
+        const actions = document.createElement("div");
+        actions.className = "application-actions";
 
         //edit button 
         const editButton = document.createElement("button");
         editButton.textContent = "Edit";
+        editButton.className = "edit-button";
         editButton.addEventListener("click", () => {
             companyField.value = application.Company;
             roleField.value = application.Role;
@@ -135,7 +141,7 @@ function renderApplications(): void {
         //delete button
         const deleteButton = document.createElement("button");
         deleteButton.textContent = "Delete";
-
+        deleteButton.className = "delete-button";
         deleteButton.addEventListener("click", () => {
             const result = applications.filter((app) => {
                 return app.id !== application.id;
@@ -155,7 +161,10 @@ function renderApplications(): void {
         source.textContent = application.Source;
         status.textContent = application.Status;
 
-        card.append(company, role, date, source, status, editButton, deleteButton);
+        details.append(company, role, date, source, status);
+        actions.append(editButton, deleteButton);
+
+        card.append(details, actions);
         appList.append(card);
     });
 }

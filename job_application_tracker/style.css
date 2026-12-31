@@ -337,6 +337,98 @@ h1 span {
     line-height: 1.6;
 }
 
+
+/* Application Cards */
+
+.application-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: #fff;
+    transition: .2s;
+}
+
+.application-card:hover {
+    border-color: #cbd9bd;
+    transform: translateY(-2px);
+}
+
+.application-details {
+    min-width: 0;
+}
+
+.application-details h3 {
+    font-size: 15px;
+    letter-spacing: -.3px;
+}
+
+.application-details p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.application-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.edit-button,
+.delete-button {
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.edit-button {
+    background: #eef5e7;
+    color: #45652e;
+    border: 1px solid #dce9cf;
+}
+
+.edit-button:hover {
+    background: #dcecc9;
+}
+
+.delete-button {
+    background: #fff0ee;
+    color: #bd4940;
+    border: 1px solid #f3d9d5;
+}
+
+.delete-button:hover {
+    background: #ffe0dc;
+}
+
+/* Mobile Application Cards */
+
+@media (max-width: 500px) {
+    .application-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .application-actions {
+        width: 100%;
+    }
+
+    .edit-button,
+    .delete-button {
+        flex: 1;
+    }
+}
+
+
 /* Form */
 
 .form-panel {
