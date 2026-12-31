@@ -48,7 +48,7 @@ A TypeScript-based job application tracker that helps users organize and manage 
 2. Open the project directory:
 
    ```bash
-   cd job_application_tracker
+   cd JavaScript_revision/job_application_tracker
    ```
 
 3. Install dependencies:
