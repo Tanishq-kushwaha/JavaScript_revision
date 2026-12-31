@@ -7,7 +7,7 @@
 
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Practice-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub">
 
-  <img src="https://img.shields.io/badge/Day%2031-In%20Progress-orange?style=for-the-badge" alt="Day 31 in progress">
+  <img src="https://img.shields.io/badge/Day%2031-Completed-brightgreen?style=for-the-badge" alt="Day 31 completed">
 </p>
 
 ---
@@ -51,7 +51,7 @@ The journey also includes a practical project: a **Job Application Tracker** bui
 | TypeScript Fundamentals                  | ✅ Completed   |
 | TypeScript Generics & Utility Types      | ✅ Completed   |
 | Practical TypeScript Project             | ✅ Completed   |
-| Project Documentation & Final Assessment | 🟡 In Progress |
+| Project Documentation & Final Assessment | ✅ Completed   |
 
 **Current milestone:** Day 31 — Ship, Document & Monthly Assessment.
 
@@ -412,7 +412,7 @@ Improved the Job Application Tracker with more practical functionality.
 
 ### Day 31 — Ship, Document & Monthly Assessment
 
-**Status: 🟡 In Progress**
+**Status: ✅ Completed**
 
 Planned final activities:
 
