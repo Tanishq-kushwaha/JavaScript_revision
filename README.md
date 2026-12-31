@@ -474,6 +474,8 @@ A practical TypeScript project developed as part of this learning journey.
 
 ### Screenshot
 
+![APPLY Job Application Tracker Dashboard](job_application_tracker/screenshots/dashboard.png)
+
 ### Known Limitations
 
 - Data is stored in the current browser's Local Storage.
@@ -605,6 +607,6 @@ Learning JavaScript, TypeScript and frontend development through structured prac
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Consistency over shortcuts. Understanding over copying. Progress over perfection. 🚀\</strong>
-\</p>
+<p align="center">
+  <strong>Consistency over shortcuts. Understanding over copying. Progress over perfection. 🚀</strong>
+</p>
